@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="es" xml:lang="es">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>5 - Pricing and Reserving for Short-Term Insurance Coverages | Fundamentals of Actuarial Mathematics</title>
+  <meta name="description" content="5 - Pricing and Reserving for Short-Term Insurance Coverages | Fundamentals of Actuarial Mathematics" />
+  <meta name="generator" content="bookdown 0.47 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="5 - Pricing and Reserving for Short-Term Insurance Coverages | Fundamentals of Actuarial Mathematics" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="5 - Pricing and Reserving for Short-Term Insurance Coverages | Fundamentals of Actuarial Mathematics" />
+  
+  
+  
+
+<meta name="author" content="John Rodríguez" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="introduction-to-credibility.html"/>
+<link rel="next" href="option-pricing-fundamentals.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html#section" id="toc-section"></a></li>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html"><i class="fa fa-check"></i>1 - Short-Term Insurance and Reinsurance Coverages</a>
+<ul>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html#coverage-modifications-and-reinsurance"><i class="fa fa-check"></i>1.1 - Coverage Modifications and Reinsurance</a>
+<ul>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html#el-siniestro-original-no-es-la-p%C3%A9rdida-final-de-la-aseguradora"><i class="fa fa-check"></i>1.1.1 El siniestro original no es la pérdida final de la aseguradora</a></li>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html#el-deducible-el-l%C3%ADmite-de-cobertura-y-el-coaseguro-esculpen-el-pago-bruto"><i class="fa fa-check"></i>1.1.2 El deducible, el límite de cobertura y el coaseguro esculpen el pago bruto</a></li>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html#el-factor-de-eliminaci%C3%B3n-de-p%C3%A9rdidas-ler-mide-d%C3%B3lares-de-siniestro-no-cantidad-de-reclamaciones"><i class="fa fa-check"></i>1.1.3 El factor de eliminación de pérdidas (LER) mide dólares de siniestro, no cantidad de reclamaciones</a></li>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html#los-deducibles-nominales-fijos-distorsionan-la-transmisi%C3%B3n-de-la-inflaci%C3%B3n"><i class="fa fa-check"></i>1.1.4 Los deducibles nominales fijos distorsionan la transmisión de la inflación</a></li>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html#el-reaseguro-no-reduce-la-deuda-con-el-asegurado-redistribuye-el-costo-de-los-pagos"><i class="fa fa-check"></i>1.1.5 El reaseguro no reduce la deuda con el asegurado: redistribuye el costo de los pagos</a></li>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html#quota-share-y-exceso-de-p%C3%A9rdida-reestructuran-el-perfil-de-riesgo-retenido-de-formas-opuestas"><i class="fa fa-check"></i>1.1.6 Quota Share y Exceso de Pérdida reestructuran el perfil de riesgo retenido de formas opuestas</a></li>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html#la-tarificaci%C3%B3n-y-la-constituci%C3%B3n-de-reservas-exigen-definir-si-la-base-es-bruta-o-neta"><i class="fa fa-check"></i>1.1.7 La tarificación y la constitución de reservas exigen definir si la base es bruta o neta</a></li>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html#cierre-y-puente-final"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="short-term-insurance-and-reinsurance-coverages.html"><a href="short-term-insurance-and-reinsurance-coverages.html#ejercicios"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html"><i class="fa fa-check"></i>2 - Severity, Frequency, and Aggregate Models</a>
+<ul>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#basics"><i class="fa fa-check"></i>2.1 - Basics</a>
+<ul>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#una-media-de-18000-d%C3%B3lares-puede-ocultar-casi-toda-la-historia"><i class="fa fa-check"></i>2.1.1 Una media de 18,000 dólares puede ocultar casi toda la historia</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#la-probabilidad-acumulada-y-la-supervivencia-describen-los-umbrales-del-contrato"><i class="fa fa-check"></i>2.1.2 La probabilidad acumulada y la supervivencia describen los umbrales del contrato</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-intervalo-mide-el-evento-y-la-probabilidad-condicional-cambia-el-denominador"><i class="fa fa-check"></i>2.1.3 El intervalo mide el evento y la probabilidad condicional cambia el denominador</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#los-percentiles-marcan-fronteras-pero-no-describen-el-riesgo-de-cola"><i class="fa fa-check"></i>2.1.4 Los percentiles marcan fronteras pero no describen el riesgo de cola</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#los-momentos-resumen-la-forma-de-la-incertidumbre-en-unidades-f%C3%ADsicas-y-cuadr%C3%A1ticas"><i class="fa fa-check"></i>2.1.5 Los momentos resumen la forma de la incertidumbre en unidades físicas y cuadráticas</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-valor-observado-en-el-mundo-no-es-la-distribuci%C3%B3n-te%C3%B3rica-del-actuario"><i class="fa fa-check"></i>2.1.6 El valor observado en el mundo no es la distribución teórica del actuario</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#cierre-y-puente-final-1"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#ejercicios-1"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#severity-models"><i class="fa fa-check"></i>2.2 - Severity Models</a>
+<ul>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#dos-candidatos-que-comparten-la-media-pueden-esconder-colas-opuestas"><i class="fa fa-check"></i>2.2.1 Dos candidatos que comparten la media pueden esconder colas opuestas</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-par%C3%A1metro-de-escala-expande-la-dimensi%C3%B3n-monetaria-sin-alterar-la-forma-relativa"><i class="fa fa-check"></i>2.2.2 El parámetro de escala expande la dimensión monetaria sin alterar la forma relativa</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-par%C3%A1metro-de-forma-esculpe-la-asimetr%C3%ADa-y-el-espesor-de-la-cola"><i class="fa fa-check"></i>2.2.3 El parámetro de forma esculpe la asimetría y el espesor de la cola</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#lognormal-y-lomax-revelan-la-divergencia-invisible-en-la-cola-extrema"><i class="fa fa-check"></i>2.2.4 Lognormal y Lomax revelan la divergencia invisible en la cola extrema</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#las-familias-de-distribuciones-se-entrelazan-mediante-transformaciones-y-l%C3%ADmites"><i class="fa fa-check"></i>2.2.5 Las familias de distribuciones se entrelazan mediante transformaciones y límites</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#cierre-y-puente-final-2"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#ejercicios-2"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#severity-models-with-coverage-modifications"><i class="fa fa-check"></i>2.3 - Severity Models with Coverage Modifications</a>
+<ul>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#dos-promedios-correctos-revelan-que-el-denominador-determina-el-significado-del-pago"><i class="fa fa-check"></i>2.3.1 Dos promedios correctos revelan que el denominador determina el significado del pago</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-deducible-acumula-masa-en-el-cero-y-desplaza-los-pagos-positivos"><i class="fa fa-check"></i>2.3.2 El deducible acumula masa en el cero y desplaza los pagos positivos</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-factor-de-eliminaci%C3%B3n-de-p%C3%A9rdidas-mide-d%C3%B3lares-no-conteos-de-siniestros"><i class="fa fa-check"></i>2.3.3 El factor de eliminación de pérdidas mide dólares, no conteos de siniestros</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-l%C3%ADmite-trunca-la-cola-extrema-y-crea-un-punto-de-acumulaci%C3%B3n-contractual"><i class="fa fa-check"></i>2.3.4 El límite trunca la cola extrema y crea un punto de acumulación contractual</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#los-l%C3%ADmites-incrementados-dependen-del-comportamiento-asint%C3%B3tico-de-la-cola"><i class="fa fa-check"></i>2.3.5 Los límites incrementados dependen del comportamiento asintótico de la cola</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#la-inflaci%C3%B3n-interact%C3%BAa-de-forma-no-lineal-con-los-umbrales-nominales-fijos"><i class="fa fa-check"></i>2.3.6 La inflación interactúa de forma no lineal con los umbrales nominales fijos</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#cierre-y-puente-final-3"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#ejercicios-3"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#frequency-models"><i class="fa fa-check"></i>2.4 - Frequency Models</a>
+<ul>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#una-frecuencia-media-de-0.060-no-decide-cu%C3%A1ntos-claims-veremos"><i class="fa fa-check"></i>2.4.1 Una frecuencia media de 0.060 no decide cuántos claims veremos</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#la-clase-ab0-unifica-las-distribuciones-discretas-mediante-su-relaci%C3%B3n-recursiva"><i class="fa fa-check"></i>2.4.2 La clase <span class="math inline">\((a,b,0)\)</span> unifica las distribuciones discretas mediante su relación recursiva</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#poisson-binomial-y-binomial-negativa-representan-tres-estructuras-de-dispersi%C3%B3n-distintas"><i class="fa fa-check"></i>2.4.3 Poisson, Binomial y Binomial Negativa representan tres estructuras de dispersión distintas</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#la-clase-ab1-flexibiliza-el-origen-para-modelar-ceros-modificados-o-truncados"><i class="fa fa-check"></i>2.4.4 La clase <span class="math inline">\((a,b,1)\)</span> flexibiliza el origen para modelar ceros modificados o truncados</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#la-selecci%C3%B3n-del-modelo-de-frecuencia-exige-interrogar-la-naturaleza-f%C3%ADsica-del-proceso"><i class="fa fa-check"></i>2.4.5 La selección del modelo de frecuencia exige interrogar la naturaleza física del proceso</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#desaf%C3%ADos-al-lector"><i class="fa fa-check"></i>Desafíos al Lector</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#cierre-y-puente-final-4"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#ejercicios-4"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#aggregate-models"><i class="fa fa-check"></i>2.5 - Aggregate Models</a>
+<ul>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#la-cartera-no-paga-el-presupuesto-esperado-el-costo-anual-es-una-suma-aleatoria"><i class="fa fa-check"></i>2.5.1 La cartera no paga el presupuesto esperado: el costo anual es una suma aleatoria</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#dos-fuentes-de-incertidumbre-componen-la-volatilidad-agregada-de-la-cartera"><i class="fa fa-check"></i>2.5.2 Dos fuentes de incertidumbre componen la volatilidad agregada de la cartera</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#una-misma-media-agregada-puede-esconder-perfiles-de-riesgo-y-volatilidades-incompatibles"><i class="fa fa-check"></i>2.5.3 Una misma media agregada puede esconder perfiles de riesgo y volatilidades incompatibles</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-modelo-de-riesgo-individual-expone-el-aporte-espec%C3%ADfico-de-cada-exposici%C3%B3n"><i class="fa fa-check"></i>2.5.4 El modelo de riesgo individual expone el aporte específico de cada exposición</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#la-aproximaci%C3%B3n-normal-impone-simetr%C3%ADa-pero-simplifica-el-c%C3%A1lculo-del-centro"><i class="fa fa-check"></i>2.5.5 La aproximación Normal impone simetría pero simplifica el cálculo del centro</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#la-aproximaci%C3%B3n-lognormal-respeta-la-naturaleza-no-negativa-y-asim%C3%A9trica-de-las-p%C3%A9rdidas"><i class="fa fa-check"></i>2.5.6 La aproximación Lognormal respeta la naturaleza no negativa y asimétrica de las pérdidas</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#dos-momentos-id%C3%A9nticos-no-determinan-la-cola-de-la-distribuci%C3%B3n-agregada"><i class="fa fa-check"></i>2.5.7 Dos momentos idénticos no determinan la cola de la distribución agregada</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#cierre-y-puente-final-5"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#ejercicios-5"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#risk-measures"><i class="fa fa-check"></i>2.6 - Risk Measures</a>
+<ul>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-percentil-define-la-frontera-de-la-cola-pero-ignora-lo-que-ocurre-dentro-de-ella"><i class="fa fa-check"></i>2.6.1 El percentil define la frontera de la cola pero ignora lo que ocurre dentro de ella</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-valor-en-riesgo-de-cola-integra-la-severidad-promedio-de-los-escenarios-extremos"><i class="fa fa-check"></i>2.6.2 El Valor en Riesgo de Cola integra la severidad promedio de los escenarios extremos</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#lognormal-y-lomax-revelan-por-qu%C3%A9-el-umbral-de-entrada-no-determina-el-costo-de-la-cat%C3%A1strofe"><i class="fa fa-check"></i>2.6.3 Lognormal y Lomax revelan por qué el umbral de entrada no determina el costo de la catástrofe</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#las-propiedades-deseables-exigen-que-la-medida-de-riesgo-respete-la-l%C3%B3gica-de-la-diversificaci%C3%B3n"><i class="fa fa-check"></i>2.6.4 Las propiedades deseables exigen que la medida de riesgo respete la lógica de la diversificación</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-valor-en-riesgo-puede-penalizar-la-diversificaci%C3%B3n-de-riesgos-independientes"><i class="fa fa-check"></i>2.6.5 El Valor en Riesgo puede penalizar la diversificación de riesgos independientes</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#el-soporte-f%C3%ADsico-del-modelo-rige-la-convergencia-anal%C3%ADtica-de-los-momentos-de-la-cola"><i class="fa fa-check"></i>2.6.6 El soporte físico del modelo rige la convergencia analítica de los momentos de la cola</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#la-asimetr%C3%ADa-del-colapso-un-percentil-finito-puede-convivir-con-una-p%C3%A9rdida-promedio-infinita"><i class="fa fa-check"></i>2.6.7 La asimetría del colapso: un percentil finito puede convivir con una pérdida promedio infinita</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#cierre-y-puente-final-6"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="severity-frequency-and-aggregate-models.html"><a href="severity-frequency-and-aggregate-models.html#ejercicios-6"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html"><i class="fa fa-check"></i>3 - Parametric Estimation</a>
+<ul>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#maximum-likelihood-estimators"><i class="fa fa-check"></i>3.1 - Maximum Likelihood Estimators</a>
+<ul>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#la-verosimilitud-mide-la-compatibilidad-de-los-par%C3%A1metros-con-los-datos-que-alcanzamos-a-observar"><i class="fa fa-check"></i>3.1.1 La verosimilitud mide la compatibilidad de los parámetros con los datos que alcanzamos a observar</a></li>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#el-logaritmo-convierte-la-acumulaci%C3%B3n-multiplicativa-en-una-suma-anal%C3%ADticamente-manejable"><i class="fa fa-check"></i>3.1.2 El logaritmo convierte la acumulación multiplicativa en una suma analíticamente manejable</a></li>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#el-volumen-de-exposici%C3%B3n-define-la-escala-de-la-verosimilitud-de-frecuencia"><i class="fa fa-check"></i>3.1.3 El volumen de exposición define la escala de la verosimilitud de frecuencia</a></li>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#las-carteras-agregadas-exigen-distinguir-entre-la-observaci%C3%B3n-de-componentes-y-la-de-totales-de-caja"><i class="fa fa-check"></i>3.1.4 Las carteras agregadas exigen distinguir entre la observación de componentes y la de totales de caja</a></li>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#agrupar-datos-destruye-la-precisi%C3%B3n-individual-pero-conserva-la-estructura-del-intervalo"><i class="fa fa-check"></i>3.1.5 Agrupar datos destruye la precisión individual pero conserva la estructura del intervalo</a></li>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#el-truncamiento-condicional-corrige-el-sesgo-del-mecanismo-de-entrada-a-la-muestra"><i class="fa fa-check"></i>3.1.6 El truncamiento condicional corrige el sesgo del mecanismo de entrada a la muestra</a></li>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#la-censura-contractual-preserva-la-existencia-del-claim-pero-limita-el-conocimiento-de-su-magnitud-extrema"><i class="fa fa-check"></i>3.1.7 La censura contractual preserva la existencia del claim pero limita el conocimiento de su magnitud extrema</a></li>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#mismas-cifras-observadas-exigen-estimaciones-divergentes-bajo-mecanismos-de-observaci%C3%B3n-dis%C3%ADmiles"><i class="fa fa-check"></i>3.1.8 Mismas cifras observadas exigen estimaciones divergentes bajo mecanismos de observación disímiles</a></li>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#cierre-y-puente-final-7"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="parametric-estimation.html"><a href="parametric-estimation.html#ejercicios-7"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="introduction-to-credibility.html"><a href="introduction-to-credibility.html"><i class="fa fa-check"></i>4 - Introduction to Credibility</a>
+<ul>
+<li class="chapter" data-level="" data-path="introduction-to-credibility.html"><a href="introduction-to-credibility.html#classical-credibility"><i class="fa fa-check"></i>4.1 - Classical Credibility</a>
+<ul>
+<li class="chapter" data-level="" data-path="introduction-to-credibility.html"><a href="introduction-to-credibility.html#la-especificidad-del-dato-propio-no-garantiza-la-estabilidad-de-su-promedio"><i class="fa fa-check"></i>4.1.1 La especificidad del dato propio no garantiza la estabilidad de su promedio</a></li>
+<li class="chapter" data-level="" data-path="introduction-to-credibility.html"><a href="introduction-to-credibility.html#el-factor-de-credibilidad-es-una-ponderaci%C3%B3n-de-evidencia-no-una-probabilidad-de-certeza"><i class="fa fa-check"></i>4.1.2 El factor de credibilidad es una ponderación de evidencia, no una probabilidad de certeza</a></li>
+<li class="chapter" data-level="" data-path="introduction-to-credibility.html"><a href="introduction-to-credibility.html#el-est%C3%A1ndar-de-fluctuaci%C3%B3n-limitada-exige-acotar-el-error-de-la-cola-con-alta-probabilidad"><i class="fa fa-check"></i>4.1.3 El estándar de fluctuación limitada exige acotar el error de la cola con alta probabilidad</a></li>
+<li class="chapter" data-level="" data-path="introduction-to-credibility.html"><a href="introduction-to-credibility.html#la-ra%C3%ADz-cuadrada-de-la-exposici%C3%B3n-rescata-el-valor-informativo-de-las-muestras-peque%C3%B1as"><i class="fa fa-check"></i>4.1.4 La raíz cuadrada de la exposición rescata el valor informativo de las muestras pequeñas</a></li>
+<li class="chapter" data-level="" data-path="introduction-to-credibility.html"><a href="introduction-to-credibility.html#la-estimaci%C3%B3n-ponderada-devuelve-el-precio-hacia-el-centro-de-gravedad-de-la-cartera"><i class="fa fa-check"></i>4.1.5 La estimación ponderada devuelve el precio hacia el centro de gravedad de la cartera</a></li>
+<li class="chapter" data-level="" data-path="introduction-to-credibility.html"><a href="introduction-to-credibility.html#el-est%C3%A1ndar-pertenece-a-la-variable-de-riesgo-y-no-se-transfiere-de-forma-autom%C3%A1tica"><i class="fa fa-check"></i>4.1.6 El estándar pertenece a la variable de riesgo y no se transfiere de forma automática</a></li>
+<li class="chapter" data-level="" data-path="introduction-to-credibility.html"><a href="introduction-to-credibility.html#cierre-y-puente-final-8"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="introduction-to-credibility.html"><a href="introduction-to-credibility.html#ejercicios-8"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html"><i class="fa fa-check"></i>5 - Pricing and Reserving for Short-Term Insurance Coverages</a>
+<ul>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#loss-reserving-expected-loss-ratio-chain-ladder-y-bornhuetter-ferguson"><i class="fa fa-check"></i>5.1 - Loss Reserving: Expected Loss Ratio, Chain-Ladder y Bornhuetter-Ferguson</a>
+<ul>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-costo-%C3%BAltimo-de-un-a%C3%B1o-de-accidentes-no-es-la-cifra-que-hoy-registra-la-diagonal"><i class="fa fa-check"></i>5.1.1 El costo último de un año de accidentes no es la cifra que hoy registra la diagonal</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-m%C3%A9todo-de-raz%C3%B3n-de-siniestralidad-esperada-se-aferra-a-la-expectativa-previa-e-ignora-la-inmadurez-de-la-diagonal"><i class="fa fa-check"></i>5.1.2 El método de Razón de Siniestralidad Esperada se aferra a la expectativa previa e ignora la inmadurez de la diagonal</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-m%C3%A9todo-chain-ladder-cree-en-la-inercia-de-la-siniestralidad-emergente-para-proyectar-su-escala-final"><i class="fa fa-check"></i>5.1.3 El método Chain-Ladder cree en la inercia de la siniestralidad emergente para proyectar su escala final</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-m%C3%A9todo-bornhuetter-ferguson-equilibra-el-priori-y-el-desarrollo-seg%C3%BAn-el-tiempo-de-exposure-restante"><i class="fa fa-check"></i>5.1.4 El método Bornhuetter-Ferguson equilibra el priori y el desarrollo según el tiempo de exposure restante</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-asimetr%C3%ADa-de-los-m%C3%A9todos-se-revela-ante-perturbaciones-en-los-datos-o-en-las-primas-de-suscripci%C3%B3n"><i class="fa fa-check"></i>5.1.5 La asimetría de los métodos se revela ante perturbaciones en los datos o en las primas de suscripción</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#cierre-y-puente-final-9"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicios-9"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#data-preparation-for-ratemaking"><i class="fa fa-check"></i>5.2 - Data Preparation for Ratemaking</a>
+<ul>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-ratio-de-siniestralidad-crudo-es-una-ilusi%C3%B3n-temporal-y-operativa"><i class="fa fa-check"></i>5.2.1 El ratio de siniestralidad crudo es una ilusión temporal y operativa</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-ajuste-por-desarrollo-traduce-la-inmadurez-de-la-diagonal-en-escala-%C3%BAltima"><i class="fa fa-check"></i>5.2.2 El ajuste por desarrollo traduce la inmadurez de la diagonal en escala última</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-tendencia-de-costo-proyecta-la-severidad-y-frecuencia-hacia-el-futuro-econ%C3%B3mico"><i class="fa fa-check"></i>5.2.3 La tendencia de costo proyecta la severidad y frecuencia hacia el futuro económico</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-premium-on-leveling-reconstruye-los-ingresos-bajo-la-estructura-tarifaria-actual"><i class="fa fa-check"></i>5.2.4 La premium on-leveling reconstruye los ingresos bajo la estructura tarifaria actual</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-estructura-de-gastos-fijos-y-variables-proh%C3%ADbe-el-recargo-porcentual-simple"><i class="fa fa-check"></i>5.2.5 La estructura de gastos fijos y variables prohíbe el recargo porcentual simple</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#cierre-y-puente-final-10"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicios-10"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ratemaking-loss-cost-and-loss-ratio-methods"><i class="fa fa-check"></i>5.3 - Ratemaking: Loss Cost and Loss Ratio Methods</a>
+<ul>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-m%C3%A9todo-de-costo-de-siniestralidad-calcula-el-financiamiento-directo-por-exposici%C3%B3n"><i class="fa fa-check"></i>5.3.1 El método de Costo de Siniestralidad calcula el financiamiento directo por exposición</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-m%C3%A9todo-de-raz%C3%B3n-de-siniestralidad-traduce-la-necesidad-en-ratios-de-prima-actual"><i class="fa fa-check"></i>5.3.2 El método de Razón de Siniestralidad traduce la necesidad en ratios de prima actual</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#dos-m%C3%A9todos-un-solo-balance-la-reconciliaci%C3%B3n-algebraica-perfecta"><i class="fa fa-check"></i>5.3.3 Dos métodos, un solo balance: la reconciliación algebraica perfecta</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-asimetr%C3%ADa-de-las-indicaciones-se-revela-ante-shocks-en-el-entorno-de-suscripci%C3%B3n"><i class="fa fa-check"></i>5.3.4 La asimetría de las indicaciones se revela ante shocks en el entorno de suscripción</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-estructura-t%C3%A9cnica-de-la-tarifa-requiere-transparencia-en-la-composici%C3%B3n-de-cada-d%C3%B3lar"><i class="fa fa-check"></i>5.3.5 La estructura técnica de la tarifa requiere transparencia en la composición de cada dólar</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#cierre-y-puente-final-11"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="pricing-and-reserving-for-short-term-insurance-coverages.html"><a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicios-11"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html"><i class="fa fa-check"></i>6 - Option Pricing Fundamentals</a>
+<ul>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#introduction-to-options"><i class="fa fa-check"></i>6.1 - Introduction to Options</a>
+<ul>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-opci%C3%B3n-de-compra-define-un-derecho-asim%C3%A9trico-a-adquirir-sin-obligaci%C3%B3n"><i class="fa fa-check"></i>6.1.1 La opción de compra define un derecho asimétrico a adquirir sin obligación</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-opci%C3%B3n-de-venta-define-un-derecho-asim%C3%A9trico-a-vender-para-proteger-la-ca%C3%ADda"><i class="fa fa-check"></i>6.1.2 La opción de venta define un derecho asimétrico a vender para proteger la caída</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#el-tiempo-separa-la-prima-pagada-hoy-del-pago-contingente-recibido-ma%C3%B1ana"><i class="fa fa-check"></i>6.1.3 El tiempo separa la prima pagada hoy del pago contingente recibido mañana</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#tenedor-frente-a-emisor-la-transferencia-sim%C3%A9trica-de-suma-cero"><i class="fa fa-check"></i>6.1.4 Tenedor frente a emisor: la transferencia simétrica de suma cero</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#estar-in-the-money-define-viabilidad-de-ejercicio-no-rentabilidad-final"><i class="fa fa-check"></i>6.1.5 Estar “in-the-money” define viabilidad de ejercicio, no rentabilidad final</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-opci%C3%B3n-de-venta-como-cobertura-el-portafolio-protector"><i class="fa fa-check"></i>6.1.6 La opción de venta como cobertura: el portafolio protector</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#cierre-y-puente-final-12"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#ejercicios-12"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#put-call-parity"><i class="fa fa-check"></i>6.2 - Put-Call Parity</a>
+<ul>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#dos-portafolios-con-el-mismo-flujo-terminal-deben-valer-lo-mismo-hoy"><i class="fa fa-check"></i>6.2.1 Dos portafolios con el mismo flujo terminal deben valer lo mismo hoy</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#el-tiempo-y-el-no-arbitraje-unen-las-primas-de-call-y-put-en-una-identidad-exacta"><i class="fa fa-check"></i>6.2.2 El tiempo y el no arbitraje unen las primas de call y put en una identidad exacta</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-paridad-act%C3%BAa-como-una-b%C3%A1scula-que-pesa-tres-componentes-para-deducir-el-cuarto"><i class="fa fa-check"></i>6.2.3 La paridad actúa como una báscula que pesa tres componentes para deducir el cuarto</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#el-arbitraje-es-la-consecuencia-ineludible-de-cualquier-violaci%C3%B3n-de-la-paridad"><i class="fa fa-check"></i>6.2.4 El arbitraje es la consecuencia ineludible de cualquier violación de la paridad</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#las-posiciones-sint%C3%A9ticas-permiten-replicar-activos-sin-adquirirlos-de-forma-directa"><i class="fa fa-check"></i>6.2.5 Las posiciones sintéticas permiten replicar activos sin adquirirlos de forma directa</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#cierre-y-puente-final-13"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#ejercicios-13"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#binomial-option-pricing-model"><i class="fa fa-check"></i>6.3 - Binomial Option Pricing Model</a>
+<ul>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#el-modelo-binomial-simplifica-el-futuro-en-dos-estados-terminales-observables"><i class="fa fa-check"></i>6.3.1 El modelo binomial simplifica el futuro en dos estados terminales observables</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#el-portfolio-de-r%C3%A9plica-elimina-la-incertidumbre-de-mercado-combinando-stock-y-bono"><i class="fa fa-check"></i>6.3.2 El portfolio de réplica elimina la incertidumbre de mercado combinando stock y bono</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-delta-del-modelo-binomial-determina-de-forma-exacta-las-acciones-requeridas-para-la-cobertura"><i class="fa fa-check"></i>6.3.3 La delta del modelo binomial determina de forma exacta las acciones requeridas para la cobertura</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#el-costo-de-la-r%C3%A9plica-fija-el-precio-justo-hoy-mediante-la-autodestrucci%C3%B3n-del-arbitraje"><i class="fa fa-check"></i>6.3.4 El costo de la réplica fija el precio justo hoy mediante la autodestrucción del arbitraje</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-probabilidad-neutral-al-riesgo-es-un-atajo-algebraico-consistente-con-la-replicaci%C3%B3n"><i class="fa fa-check"></i>6.3.5 La probabilidad neutral al riesgo es un atajo algebraico consistente con la replicación</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#el-peso-neutral-al-riesgo-difiere-por-completo-de-la-expectativa-de-mercado"><i class="fa fa-check"></i>6.3.6 El peso neutral al riesgo difiere por completo de la expectativa de mercado</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-condici%C3%B3n-de-no-arbitraje-exige-que-la-tasa-libre-de-riesgo-divida-el-%C3%A1rbol"><i class="fa fa-check"></i>6.3.7 La condición de no arbitraje exige que la tasa libre de riesgo divida el árbol</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-replicaci%C3%B3n-es-un-mecanismo-general-aplicable-a-cualquier-derivado-asim%C3%A9trico"><i class="fa fa-check"></i>6.3.8 La replicación es un mecanismo general aplicable a cualquier derivado asimétrico</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#cierre-y-puente-final-14"><i class="fa fa-check"></i>Cierre y Puente Final</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#ejercicios-14"><i class="fa fa-check"></i>Ejercicios</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#black-scholes-option-pricing-model"><i class="fa fa-check"></i>6.4 - Black-Scholes Option Pricing Model</a>
+<ul>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-f%C3%B3rmula-de-black-scholes-determina-el-precio-de-no-arbitraje-en-el-tiempo-continuo"><i class="fa fa-check"></i>6.4.1 La fórmula de Black-Scholes determina el precio de no arbitraje en el tiempo continuo</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-paridad-put-call-continua-valida-la-consistencia-matem%C3%A1tica-del-modelo"><i class="fa fa-check"></i>6.4.2 La paridad put-call continua valida la consistencia matemática del modelo</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#el-delta-no-es-una-probabilidad-mide-la-sensibilidad-del-precio-y-define-la-r%C3%A9plica-local"><i class="fa fa-check"></i>6.4.3 El delta no es una probabilidad: mide la sensibilidad del precio y define la réplica local</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-cartera-delta-neutra-inmuniza-la-posici%C3%B3n-corta-frente-a-fluctuaciones-inmediatas"><i class="fa fa-check"></i>6.4.4 La cartera delta-neutra inmuniza la posición corta frente a fluctuaciones inmediatas</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#los-modelos-discreto-y-continuo-comparten-la-misma-l%C3%B3gica-econ%C3%B3mica-bajo-supuestos-distintos"><i class="fa fa-check"></i>6.4.5 Los modelos discreto y continuo comparten la misma lógica económica bajo supuestos distintos</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#el-rebalanceo-continuo-es-una-abstracci%C3%B3n-ideal-sujeta-a-fricciones-en-el-mercado-real"><i class="fa fa-check"></i>6.4.6 El rebalanceo continuo es una abstracción ideal sujeta a fricciones en el mercado real</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#las-opciones-asim%C3%A9tricas-se-revalorizan-ante-incrementos-de-la-volatilidad-modelada"><i class="fa fa-check"></i>6.4.7 Las opciones asimétricas se revalorizan ante incrementos de la volatilidad modelada</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#la-serie-actuarial-unifica-sus-partes-en-una-disciplina-com%C3%BAn-para-decidir-bajo-incertidumbre"><i class="fa fa-check"></i>6.4.8 La serie actuarial unifica sus partes en una disciplina común para decidir bajo incertidumbre</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#ejercicios-15"><i class="fa fa-check"></i>Ejercicios</a></li>
+<li class="chapter" data-level="" data-path="option-pricing-fundamentals.html"><a href="option-pricing-fundamentals.html#cierre-de-la-serie"><i class="fa fa-check"></i>Cierre de la serie</a></li>
+</ul></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Fundamentals of Actuarial Mathematics</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="pricing-and-reserving-for-short-term-insurance-coverages" class="section level1 hasAnchor">
+<h1>5 - Pricing and Reserving for Short-Term Insurance Coverages<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#pricing-and-reserving-for-short-term-insurance-coverages" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<div id="loss-reserving-expected-loss-ratio-chain-ladder-y-bornhuetter-ferguson" class="section level2 hasAnchor">
+<h2>5.1 - Loss Reserving: Expected Loss Ratio, Chain-Ladder y Bornhuetter-Ferguson<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#loss-reserving-expected-loss-ratio-chain-ladder-y-bornhuetter-ferguson" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<blockquote>
+<p><em>El costo final de un año de accidentes no está escrito en el triángulo de pérdidas actual</em></p>
+</blockquote>
+<div id="el-costo-último-de-un-año-de-accidentes-no-es-la-cifra-que-hoy-registra-la-diagonal" class="section level3 hasAnchor">
+<h3>5.1.1 El costo último de un año de accidentes no es la cifra que hoy registra la diagonal<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-costo-%C3%BAltimo-de-un-a%C3%B1o-de-accidentes-no-es-la-cifra-que-hoy-registra-la-diagonal" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>En la práctica de la contabilidad y la gestión actuarial de una compañía de seguros de daños como <strong>Meridiano Seguros</strong>, el cálculo de provisiones técnicas para siniestros pendientes de liquidación constituye la base de la solvencia institucional. Al situarnos en la fecha de valoración del <strong>31 de diciembre de 2025</strong>, el actuario jefe de Reservas, <strong>Mateo</strong>, se enfrenta a un desafío analítico central: determinar el costo último real de los siniestros que ya comenzaron a ocurrir durante los periodos de cobertura pasados (Accident Years 2021 a 2025), pero que aún no han terminado de reportarse o de pagarse en su totalidad.</p>
+<p>Para ilustrar este conflicto temporal, consideremos la siniestralidad acumulada del Accident Year 2025. Al cierre de este año, los registros contables de Meridiano Seguros muestran pérdidas acumuladas incurridas (que combinan pagos acumulados y estimaciones de casos individuales) por un importe de exactamente <strong>8.25 millones de USD</strong> a la edad de desarrollo de 12 meses. Si el director comercial de la aseguradora preguntara ingenuamente a Mateo si esa cifra representa el costo final del año 2025, la respuesta actuarial debe ser un rotundo “no”. Las reclamaciones de la cartera de seguros comerciales de daños toman meses, e incluso años, en ser notificadas por los asegurados y procesadas por los liquidadores de la compañía.</p>
+<p>Para modelar este proceso de maduración, los actuarios organizan la información en estructuras triangulares. El triángulo canónico de Meridiano Seguros registra las <strong>pérdidas brutas acumuladas reportadas/incurridas</strong> expresadas en <strong>millones de USD</strong>:</p>
+<p><span class="math display">\[\mathbf{C} = \begin{pmatrix}
+7.30 &amp; 8.20 &amp; 8.53 &amp; 8.66 &amp; \mathbf{8.70} \\
+7.48 &amp; 8.40 &amp; 8.74 &amp; \mathbf{8.87} &amp; - \\
+7.68 &amp; 8.62 &amp; \mathbf{8.96} &amp; - &amp; - \\
+7.90 &amp; \mathbf{8.86} &amp; - &amp; - &amp; - \\
+\mathbf{8.25} &amp; - &amp; - &amp; - &amp; -
+\end{pmatrix}\]</span></p>
+<p>Donde las filas representan los años de ocurrencia de los accidentes (<span class="math inline">\(i = 2021, \ldots, 2025\)</span>) y las columnas representan las edades de desarrollo evaluadas en intervalos de 12 meses (<span class="math inline">\(j = 12, 24, 36, 48, 60\)</span> meses).</p>
+<p>La diagonal más reciente, correspondiente a la fecha de valoración al 31 de diciembre de 2025, está compuesta por los valores en negrita: <span class="math inline">\(\{8.70, 8.87, 8.96, 8.86, 8.25\}\)</span> millones de USD. Cada una de estas cifras representa la acumulación de pérdidas a diferentes edades de desarrollo para cada año de accidente.</p>
+<p>El objetivo fundamental de la reserva actuarial es estimar el <strong>costo último</strong> (<span class="math inline">\(U_i\)</span>) para cada año de accidentes inmaduro (<span class="math inline">\(i &gt; 2021\)</span>) y deducir la <strong>reserva de siniestros pendientes</strong> (<span class="math inline">\(R_i\)</span>), la cual se define formalmente como la diferencia residual entre el costo último estimado y las pérdidas acumuladas observadas a la fecha de valoración:</p>
+<p><span class="math display">\[R_i = U_i - C_{i, \text{latest}}\]</span></p>
+<p>La reserva global del portafolio (<span class="math inline">\(R_{\text{total}}\)</span>) será la suma de estas obligaciones estimadas.</p>
+<p>Esta sección se apoya directamente en el recorrido de las Partes anteriores. En la Section 2.4 modelamos la frecuencia de siniestros de Meridiano mediante un conteo Poisson equidisperso, con una frecuencia general de <span class="math inline">\(0.060\)</span> reclamaciones por póliza-año; en la Section 3.1 estimamos por máxima verosimilitud esa frecuencia general en <span class="math inline">\(0.060\)</span> y la del segmento de restaurantes en <span class="math inline">\(0.085\)</span>; y en la Section 4.1 determinamos el factor de credibilidad clásica <span class="math inline">\(Z \approx 17.7\%\)</span> para ponderar la experiencia escasa de ese segmento frente al complemento de la cartera. Aquellas Partes preguntaban qué monto modelar, cómo se distribuye, cómo estimar sus parámetros y cuánto peso merece la experiencia observada. Ahora la pregunta cambia de naturaleza: el siniestro ya ocurrió y ya pertenece a un periodo pasado, pero todavía no conocemos su costo final; reservar no consiste en estimar pérdidas de eventos futuros, sino en estimar cuánto falta por reconocer de eventos ya ocurridos.</p>
+</div>
+<div id="el-método-de-razón-de-siniestralidad-esperada-se-aferra-a-la-expectativa-previa-e-ignora-la-inmadurez-de-la-diagonal" class="section level3 hasAnchor">
+<h3>5.1.2 El método de Razón de Siniestralidad Esperada se aferra a la expectativa previa e ignora la inmadurez de la diagonal<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-m%C3%A9todo-de-raz%C3%B3n-de-siniestralidad-esperada-se-aferra-a-la-expectativa-previa-e-ignora-la-inmadurez-de-la-diagonal" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>El método de <strong>Razón de Siniestralidad Esperada</strong> (<em>Expected Loss Ratio</em>, <strong>ELR</strong>) se fundamenta en una filosofía de estabilidad absoluta: ante la inmadurez de un año de accidentes joven, el actuario decide ignorar por completo las fluctuaciones tempranas registradas en el triángulo y confía ciegamente en una expectativa técnica previa (<em>prior expectation</em>). Esta expectativa se construye aplicando una tasa de siniestralidad esperada canónica, fijada para Meridiano Seguros en un <strong>75%</strong>, directamente sobre las primas ganadas del portafolio en cada periodo.</p>
+<p>La cartera define dos bases de exposición distintas por diseño para el Accident Year 2024: el estudio de frecuencia y severidad se midió sobre <strong>12,000 policy-years</strong>, mientras que el conteo de exposición ganada del año para constitución de reservas y tarificación es de <strong>12,500 exposures</strong>. Todos los cálculos de reserving y ratemaking de esta Parte se apoyan en la base de exposición ganada (12,500 exposures); bajo ella, la prima ganada del AY 2024 asciende a <strong>13.196875 millones de USD</strong>.</p>
+<p>Bajo este supuesto de estabilidad tarifaria, estimamos paso a paso las pérdidas últimas esperadas (<span class="math inline">\(U_i^{ELR} = \Pi_i \times ELR\)</span>) utilizando la tabla de primas ganadas (<span class="math inline">\(\Pi_i\)</span>) de la compañía:</p>
+<ul>
+<li><p><strong>AY 2022:</strong> Prima ganada de <span class="math inline">\(11.900M\)</span> USD <span class="math inline">\(\implies U_{2022}^{ELR} = 11.90 \times 0.75 = \mathbf{8.925M}\)</span> USD.</p></li>
+<li><p><strong>AY 2023:</strong> Prima ganada de <span class="math inline">\(12.360M\)</span> USD <span class="math inline">\(\implies U_{2023}^{ELR} = 12.36 \times 0.75 = \mathbf{9.270M}\)</span> USD.</p></li>
+<li><p><strong>AY 2024:</strong> Prima ganada de <span class="math inline">\(13.196875M\)</span> USD <span class="math inline">\(\implies U_{2024}^{ELR} = 13.196875 \times 0.75 = \mathbf{9.897656M}\)</span> USD.</p></li>
+<li><p><strong>AY 2025:</strong> Prima ganada de <span class="math inline">\(13.789125M\)</span> USD <span class="math inline">\(\implies U_{2025}^{ELR} = 13.789125 \times 0.75 = \mathbf{10.341844M}\)</span> USD.</p></li>
+</ul>
+<p>Para calcular la reserva de siniestros pendientes de cada año (<span class="math inline">\(R_i^{ELR} = U_i^{ELR} - C_{i, \text{latest}}\)</span>), Mateo resta de estos costos últimos las pérdidas incurridas observadas en la diagonal más reciente del triángulo:</p>
+<ul>
+<li><p><strong>AY 2022:</strong> <span class="math inline">\(R_{2022}^{ELR} = 8.925 - 8.87 = \mathbf{0.055M}\)</span> USD.</p></li>
+<li><p><strong>AY 2023:</strong> <span class="math inline">\(R_{2023}^{ELR} = 9.270 - 8.96 = \mathbf{0.310M}\)</span> USD.</p></li>
+<li><p><strong>AY 2024:</strong> <span class="math inline">\(R_{2024}^{ELR} = 9.897656 - 8.86 = \mathbf{1.037656M}\)</span> USD.</p></li>
+<li><p><strong>AY 2025:</strong> <span class="math inline">\(R_{2025}^{ELR} = 10.341844 - 8.25 = \mathbf{2.091844M}\)</span> USD.</p></li>
+</ul>
+<p>Es una exigencia conceptual de primer orden destacar el tratamiento del <strong>Accident Year 2021</strong>. Al 31 de diciembre de 2025, el año 2021 ha alcanzado una edad de desarrollo de 60 meses. De acuerdo con las hipótesis operativas de la aseguradora, a los 60 meses se considera que un año de accidentes está completamente maduro y cerrado, lo que significa que no se espera desarrollo adicional más allá de esta edad terminal (<span class="math inline">\(F_{60} = 1.0\)</span>).</p>
+<p>Por lo tanto, la reserva para AY 2021 se establece de forma exacta en <strong>cero</strong> (<span class="math inline">\(R_{2021} = 0\)</span>), y su costo último estimado coincide directamente con su valor observado de <strong>8.70 millones de USD</strong>, independientemente de lo que indicara el priori inicial de suscripción (<span class="math inline">\(8.625M\)</span> USD). La realidad del siniestro maduro prevalece sobre cualquier supuesto teórico previo.</p>
+<p>Excluyendo el año 2021 completamente desarrollado, la reserva técnica global calculada bajo el método de Expected Loss Ratio asciende a:</p>
+<p><span class="math display">\[R_{\text{total}}^{ELR} = 0.055 + 0.310 + 1.037656 + 2.091844 = \mathbf{3.494500\text{ millones de USD}}\]</span></p>
+<p>(operacionalmente redondeada a <strong>3.495 millones de USD</strong> en los reportes de control).</p>
+<p>Este método aporta una enorme estabilidad cuando se evalúan años extremadamente jóvenes (como el AY 2025 a los 12 meses), donde la siniestralidad emergente es escasa y altamente volátil. Sin embargo, su debilidad estructural radica en que es insensible a las desviaciones reales observadas: si la diagonal muestra una siniestralidad sistemáticamente superior al priori (lo que sugeriría una insuficiencia de tarifa), el método ELR ignorará esa señal de alerta y mantendrá sin inmutarse el costo último original.</p>
+</div>
+<div id="el-método-chain-ladder-cree-en-la-inercia-de-la-siniestralidad-emergente-para-proyectar-su-escala-final" class="section level3 hasAnchor">
+<h3>5.1.3 El método Chain-Ladder cree en la inercia de la siniestralidad emergente para proyectar su escala final<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-m%C3%A9todo-chain-ladder-cree-en-la-inercia-de-la-siniestralidad-emergente-para-proyectar-su-escala-final" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>En el extremo opuesto del espectro conceptual se sitúa el método <strong>Chain-Ladder</strong> (o de factores de desarrollo). Este enfoque no confía en primas ganadas ni en supuestos externos de tarificación; cree firmemente en la inercia del propio triángulo de pérdidas. Asume que el patrón histórico de maduración de los años antiguos es representativo y se repetirá de manera estable en los años más jóvenes.</p>
+<p>Para aplicar el método, Mateo calcula primero los factores de desarrollo de edad a edad volumen-ponderados (<em>link ratios</em>, <span class="math inline">\(f_j\)</span>), que miden el crecimiento relativo de la siniestralidad acumulada de un intervalo anual a otro:</p>
+<ul>
+<li><p><strong>Factor de 12 a 24 meses (<span class="math inline">\(f_{12-24}\)</span>):</strong></p>
+<p><span class="math display">\[f_{12-24} = \frac{8.20 + 8.40 + 8.62 + 8.86}{7.30 + 7.48 + 7.68 + 7.90} = \frac{34.08}{30.36} = \mathbf{1.12253}\]</span></p></li>
+<li><p><strong>Factor de 24 a 36 meses (<span class="math inline">\(f_{24-36}\)</span>):</strong></p>
+<p><span class="math display">\[f_{24-36} = \frac{8.53 + 8.74 + 8.96}{8.20 + 8.40 + 8.62} = \frac{26.23}{25.22} = \mathbf{1.04005}\]</span></p></li>
+<li><p><strong>Factor de 36 a 48 meses (<span class="math inline">\(f_{36-48}\)</span>):</strong></p>
+<p><span class="math display">\[f_{36-48} = \frac{8.66 + 8.87}{8.53 + 8.74} = \frac{17.53}{17.27} = \mathbf{1.01506}\]</span></p></li>
+<li><p><strong>Factor de 48 a 60 meses (<span class="math inline">\(f_{48-60}\)</span>):</strong></p>
+<p><span class="math display">\[f_{48-60} = \frac{8.70}{8.66} = \mathbf{1.00462}\]</span></p></li>
+</ul>
+<p>A partir de estos factores individuales, se construyen los <strong>factores de desarrollo acumulados</strong> (<span class="math inline">\(F_j = \prod_{k \ge j} f_k\)</span>), que proyectan la siniestralidad desde una edad de desarrollo determinada hasta su madurez total a los 60 meses:</p>
+<ul>
+<li><p><span class="math inline">\(F_{48} = f_{48-60} = \mathbf{1.00462}\)</span></p></li>
+<li><p><span class="math inline">\(F_{36} = 1.00461894 \times 1.01505501 = \mathbf{1.01974}\)</span></p></li>
+<li><p><span class="math inline">\(F_{24} = 1.01974348 \times 1.04004758 = \mathbf{1.06058}\)</span></p></li>
+<li><p><span class="math inline">\(F_{12} = 1.06058174 \times 1.12252964 = \mathbf{1.19053}\)</span></p></li>
+</ul>
+<p>Utilizando estos factores acumulados, Mateo proyecta el costo último (<span class="math inline">\(U_i^{CL} = C_{i, \text{latest}} \times F_j\)</span>) y calcula de forma directa las reservas Chain-Ladder (<span class="math inline">\(R_i^{CL} = C_{i, \text{latest}} \times [F_j - 1]\)</span>):</p>
+<ul>
+<li><p><strong>AY 2021 (60 meses):</strong> <span class="math inline">\(U_{2021}^{CL} = 8.70 \times 1.0 = \mathbf{8.700000M}\)</span> USD <span class="math inline">\(\implies R_{2021}^{CL} = \mathbf{0}\)</span>.</p></li>
+<li><p><strong>AY 2022 (48 meses):</strong> <span class="math inline">\(U_{2022}^{CL} = 8.87 \times 1.00461894 = \mathbf{8.910970M}\)</span> USD <span class="math inline">\(\implies R_{2022}^{CL} = \mathbf{0.040970M}\)</span> USD.</p></li>
+<li><p><strong>AY 2023 (36 meses):</strong> <span class="math inline">\(U_{2023}^{CL} = 8.96 \times 1.01974348 = \mathbf{9.136902M}\)</span> USD <span class="math inline">\(\implies R_{2023}^{CL} = \mathbf{0.176902M}\)</span> USD.</p></li>
+<li><p><strong>AY 2024 (24 meses):</strong> <span class="math inline">\(U_{2024}^{CL} = 8.86 \times 1.06058174 = \mathbf{9.396754M}\)</span> USD <span class="math inline">\(\implies R_{2024}^{CL} = \mathbf{0.536754M}\)</span> USD.</p></li>
+<li><p><strong>AY 2025 (12 meses):</strong> <span class="math inline">\(U_{2025}^{CL} = 8.25 \times 1.19053445 = \mathbf{9.821909M}\)</span> USD <span class="math inline">\(\implies R_{2025}^{CL} = \mathbf{1.571909M}\)</span> USD.</p></li>
+</ul>
+<p>Sumando las contribuciones de cada periodo, la reserva pendiente de Chain-Ladder para el portafolio de Meridiano Seguros asciende a:</p>
+<p><span class="math display">\[R_{\text{total}}^{CL} = 0 + 0.040970 + 0.176902 + 0.536754 + 1.571909 = \mathbf{2.326535\text{ millones de USD}}\]</span></p>
+<p>(congelado en los reportes de control de la Biblia Numérica en <strong>2.327 millones de USD</strong>).</p>
+<p>Es crucial que el actuario asimile el supuesto operativo implícito: <strong>Chain-Ladder asume que la velocidad de reporte y procesamiento de siniestros en Meridiano es estrictamente estable en el tiempo</strong>. Si el departamento de reclamaciones sufriera un retraso operativo masivo a finales de 2025, la siniestralidad acumulada en la diagonal más reciente disminuiría de forma artificial. Chain-Ladder interpretaría erróneamente esta reducción de reporte como una mejora en el riesgo de la cartera y subestimaría gravemente la reserva final, proyectando una falsa suficiencia de capital.</p>
+</div>
+<div id="el-método-bornhuetter-ferguson-equilibra-el-priori-y-el-desarrollo-según-el-tiempo-de-exposure-restante" class="section level3 hasAnchor">
+<h3>5.1.4 El método Bornhuetter-Ferguson equilibra el priori y el desarrollo según el tiempo de exposure restante<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-m%C3%A9todo-bornhuetter-ferguson-equilibra-el-priori-y-el-desarrollo-seg%C3%BAn-el-tiempo-de-exposure-restante" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Ante el conflicto entre la total dependencia del priori del método ELR y la volatilidad incontrolada a edades tempranas de Chain-Ladder, surge el método <strong>Bornhuetter-Ferguson</strong> (<strong>BF</strong>) como un modelo de equilibrio elegante y robusto. Este enfoque reconoce que las pérdidas observadas hasta la fecha (<span class="math inline">\(C_{i, \text{latest}}\)</span>) representan información fáctica innegable que debe preservarse; sin embargo, para la porción de siniestros que aún no ha emergido en el triángulo, decide confiar en el priori esperado de suscripción ponderado por la fracción teórica de desarrollo pendiente.</p>
+<p>Matemáticamente, denotemos el porcentaje de pérdidas ya desarrollado a la edad <span class="math inline">\(j\)</span> como <span class="math inline">\(p_j = 1/F_j\)</span>. La porción pendiente de desarrollo (o porcentaje unreported) es consecuentemente <span class="math inline">\(1 - p_j = 1 - 1/F_j\)</span>. La reserva de Bornhuetter-Ferguson se define de forma aditiva aplicando esta fracción no desarrollada al priori de pérdida última técnica de la cartera (<span class="math inline">\(U_i^{prior} = \Pi_i \times ELR\)</span>):</p>
+<p><span class="math display">\[R_i^{BF} = U_i^{prior} \times \left( 1 - p_j \right) = U_i^{prior} \times \left( 1 - \frac{1}{F_j} \right)\]</span></p>
+<p>El costo último estimado bajo el método BF se obtiene sumando la siniestralidad observada y la reserva calculada (<span class="math inline">\(U_i^{BF} = C_{i, \text{latest}} + R_i^{BF}\)</span>).</p>
+<p>Aplicando esta formulación al portafolio de Meridiano Seguros, Mateo calcula las reservas y los últimos proyectados:</p>
+<ul>
+<li><p><strong>AY 2021 (60 meses):</strong> Totalmente desarrollado <span class="math inline">\(\implies p_{60} = 1.0 \implies R_{2021}^{BF} = \mathbf{0} \implies U_{2021}^{BF} = \mathbf{8.700000M}\)</span> USD.</p></li>
+<li><p><strong>AY 2022 (48 meses):</strong> Priori de <span class="math inline">\(8.925M\)</span> USD. Porcentaje pendiente del <span class="math inline">\(0.45977\%\)</span> <span class="math inline">\(\implies R_{2022}^{BF} = 8.925 \times 0.00459774 = \mathbf{0.041034M}\)</span> USD <span class="math inline">\(\implies U_{2022}^{BF} = 8.87 + 0.041034 = \mathbf{8.911034M}\)</span> USD.</p></li>
+<li><p><strong>AY 2023 (36 meses):</strong> Priori de <span class="math inline">\(9.270M\)</span> USD. Porcentaje pendiente del <span class="math inline">\(1.93612\%\)</span> <span class="math inline">\(\implies R_{2023}^{BF} = 9.270 \times 0.01936125 = \mathbf{0.179479M}\)</span> USD <span class="math inline">\(\implies U_{2023}^{BF} = 8.96 + 0.179479 = \mathbf{9.139479M}\)</span> USD.</p></li>
+<li><p><strong>AY 2024 (24 meses):</strong> Priori de <span class="math inline">\(9.897656M\)</span> USD. Porcentaje pendiente del <span class="math inline">\(5.71212\%\)</span> <span class="math inline">\(\implies R_{2024}^{BF} = 9.897656 \times 0.05712122 = \mathbf{0.565366M}\)</span> USD <span class="math inline">\(\implies U_{2024}^{BF} = 8.86 + 0.565366 = \mathbf{9.425366M}\)</span> USD.</p></li>
+<li><p><strong>AY 2025 (12 meses):</strong> Priori de <span class="math inline">\(10.341844M\)</span> USD. Porcentaje pendiente del <span class="math inline">\(16.00411\%\)</span> <span class="math inline">\(\implies R_{2025}^{BF} = 10.341844 \times 0.16004110 = \mathbf{1.655120M}\)</span> USD <span class="math inline">\(\implies U_{2025}^{BF} = 8.25 + 1.655120 = \mathbf{9.905120M}\)</span> USD.</p></li>
+</ul>
+<p>Sumando las reservas individuales, Mateo obtiene la reserva global de Bornhuetter-Ferguson para Meridiano:</p>
+<p><span class="math display">\[R_{\text{total}}^{BF} = 0 + 0.041034 + 0.179479 + 0.565366 + 1.655120 = \mathbf{2.441000\text{ millones de USD}}\]</span></p>
+<p>(congelado en los reportes de control de la Biblia Numérica en <strong>2.441 millones de USD</strong>).</p>
+<p>Este desarrollo desvela el elegante funcionamiento del método Bornhuetter-Ferguson: <strong>el peso asignado al priori y a la inercia del desarrollo se balancea de forma dinámica en función de la madurez del periodo</strong>. En años altamente inmaduros (AY 2025 a los 12 meses), donde el porcentaje de pérdidas pendiente de emerger es muy elevado (<span class="math inline">\(16.00\%\)</span>), el método BF otorga la gran mayoría del peso de la reserva al priori de suscripción (<span class="math inline">\(1.655M\)</span> de reserva frente a los <span class="math inline">\(1.572M\)</span> de Chain-Ladder). Conforme el año avanza y se vuelve más maduro (AY 2022 a los 48 meses), el porcentaje unreported cae drásticamente al <span class="math inline">\(0.46\%\)</span>, y el cálculo de la reserva se rige de forma casi exclusiva por las pérdidas reales acumuladas en el triángulo, convergiendo los resultados últimos de BF y Chain-Ladder (<span class="math inline">\(8.911M\)</span> USD).</p>
+</div>
+<div id="la-asimetría-de-los-métodos-se-revela-ante-perturbaciones-en-los-datos-o-en-las-primas-de-suscripción" class="section level3 hasAnchor">
+<h3>5.1.5 La asimetría de los métodos se revela ante perturbaciones en los datos o en las primas de suscripción<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-asimetr%C3%ADa-de-los-m%C3%A9todos-se-revela-ante-perturbaciones-en-los-datos-o-en-las-primas-de-suscripci%C3%B3n" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Para consolidar el aprendizaje, el actuario jefe de Reservas debe comprender con rigor cómo reacciona cada uno de los tres métodos ante perturbaciones en los supuestos de cálculo. Con este fin, la actuaria jefa, <strong>Irene</strong>, somete al Accident Year 2025 de Meridiano a dos pruebas dinámicas de sensibilidad:</p>
+<div id="experimento-1-shock-de-siniestralidad-reportada" class="section level4 hasAnchor">
+<h4>Experimento 1: Shock de Siniestralidad Reportada<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#experimento-1-shock-de-siniestralidad-reportada" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Supongamos que, debido al reporte tardío de un siniestro de gran magnitud en el segmento comercial de daños, las pérdidas acumuladas incurridas de AY 2025 aumentan de forma inmediata en <strong>0.50 millones de USD</strong>, pasando de 8.25 a <strong>8.75 millones de USD</strong> en el triángulo. Asumimos que los link ratios históricos y el priori de suscripción se mantienen estrictamente sin cambios.</p>
+<ul>
+<li><p><strong>Razón de Siniestralidad Esperada (ELR):</strong> El costo último de ELR se mantiene anclado al priori de suscripción en <strong>10.342 millones de USD</strong>. Por lo tanto, el shock de siniestralidad se absorbe de forma lineal reduciendo la reserva pendiente en exactamente el mismo importe: <span class="math inline">\(R_{2025} = 10.341844 - 8.75 = \mathbf{1.592M}\)</span> USD (una disminución lineal de <span class="math inline">\(\mathbf{-0.50M}\)</span> USD).</p></li>
+<li><p><strong>Chain-Ladder (CL):</strong> Al aplicar el factor acumulado de desarrollo fijo (<span class="math inline">\(F_{12} = 1.19053445\)</span>) sobre el nuevo valor de la diagonal (<span class="math inline">\(8.75M\)</span>), el costo último proyectado se incrementa en <span class="math inline">\(0.50 \times 1.19053445 = \mathbf{0.595M}\)</span> USD (pasando de 9.822 a <strong>10.417 millones de USD</strong>). La reserva Chain-Ladder aumenta consecuentemente en <span class="math inline">\(0.50 \times (1.19053445 - 1) = \mathbf{0.095M}\)</span> USD (pasando de 1.572 a <strong>1.667 millones de USD</strong>).</p></li>
+<li><p><strong>Bornhuetter-Ferguson (BF):</strong> Dado que la reserva de BF depende del priori de pérdida y del factor de desarrollo (los cuales permanecieron fijos), la reserva global de AY 2025 no sufre alteración alguna, manteniéndose firme en <strong>1.655 millones de USD</strong>. El shock de siniestralidad se transfiere directamente al costo último proyectado, el cual aumenta linealmente de 9.905 a <strong>10.405 millones de USD</strong> (un cambio absoluto de <span class="math inline">\(\mathbf{+0.50M}\)</span> USD).</p></li>
+</ul>
+</div>
+<div id="experimento-2-shock-en-el-priori-esperado-de-tarificación" class="section level4 hasAnchor">
+<h4>Experimento 2: Shock en el Priori Esperado de Tarificación<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#experimento-2-shock-en-el-priori-esperado-de-tarificaci%C3%B3n" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Supongamos ahora que, debido a un reajuste técnico del mercado, Mateo e Irene deciden que el priori esperado de pérdida última para AY 2025 debe incrementarse en un <strong>+5%</strong> de forma absoluta (lo que equivale a un aumento de <strong>+0.517 millones de USD</strong>, pasando de 10.342 a <strong>10.859 millones de USD</strong>). Las pérdidas observadas en el triángulo permanecen fijas en sus valores originales de la diagonal.</p>
+<ul>
+<li><p><strong>Razón de Siniestralidad Esperada (ELR):</strong> Tanto el costo último proyectado como la reserva absorben el 100% del shock, incrementándose en exactamente <strong>+0.517 millones de USD</strong>.</p></li>
+<li><p><strong>Chain-Ladder (CL):</strong> Al ignorar por completo las primas ganadas y el priori técnico de tarificación, los resultados de CL permanecen estrictamente inalterados.</p></li>
+<li><p><strong>Bornhuetter-Ferguson (BF):</strong> Al utilizar el priori de pérdida únicamente para la porción de cola aún no desarrollada (<span class="math inline">\(16.00\%\)</span>), la reserva de BF absorbe de forma fraccionada el shock de suscripción, aumentando en <span class="math inline">\(0.517092 \times 0.1600411 = \mathbf{0.083M}\)</span> USD (pasando de 1.655 a <strong>1.738 millones de USD</strong>). El costo último de BF aumenta consecuentemente en la misma cuantía de <strong>+0.083 millones de USD</strong>.</p></li>
+</ul>
+<p>La comparación unificada de los dos experimentos revela la profunda asimetría de información que gobierna cada método de reserva:</p>
+<table>
+<colgroup>
+<col width="21%" />
+<col width="26%" />
+<col width="26%" />
+<col width="26%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Reacción ante Shock (millones USD)</th>
+<th align="center">Razón de Siniestralidad Esperada (ELR)</th>
+<th align="center">Chain-Ladder (CL)</th>
+<th align="center">Bornhuetter-Ferguson (BF)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left"><strong>Línea Base AY 2025 Ultimate</strong></td>
+<td align="center"><strong>10.342</strong></td>
+<td align="center"><strong>9.822</strong></td>
+<td align="center"><strong>9.905</strong></td>
+</tr>
+<tr class="even">
+<td align="left"><strong>Shock Incurrido <span class="math inline">\(+0.50M\)</span> Ultimate</strong></td>
+<td align="center"><strong>10.342</strong> (Sin cambio)</td>
+<td align="center"><strong>10.417</strong> (+0.595)</td>
+<td align="center"><strong>10.405</strong> (+0.500)</td>
+</tr>
+<tr class="odd">
+<td align="left"><strong>Shock Incurrido <span class="math inline">\(+0.50M\)</span> Reserva</strong></td>
+<td align="center"><strong>1.592</strong> (Disminuye -0.500)</td>
+<td align="center"><strong>1.667</strong> (+0.095)</td>
+<td align="center"><strong>1.655</strong> (Sin cambio)</td>
+</tr>
+<tr class="even">
+<td align="left"><strong>Shock Priori +5% Ultimate</strong></td>
+<td align="center"><strong>10.859</strong> (+0.517)</td>
+<td align="center"><strong>9.822</strong> (Sin cambio)</td>
+<td align="center"><strong>9.988</strong> (+0.083)</td>
+</tr>
+<tr class="odd">
+<td align="left"><strong>Shock Priori +5% Reserva</strong></td>
+<td align="center"><strong>2.609</strong> (+0.517)</td>
+<td align="center"><strong>1.572</strong> (Sin cambio)</td>
+<td align="center"><strong>1.738</strong> (+0.083)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="el-dispositivo-de-enseñanza-retrospectiva-hindsight" class="section level4 hasAnchor">
+<h4>El Dispositivo de Enseñanza Retrospectiva (<em>Hindsight</em>)<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-dispositivo-de-ense%C3%B1anza-retrospectiva-hindsight" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Finalmente, para revelar de forma nítida la coherencia de los modelos, confrontemos las proyecciones realizadas al 31 de diciembre de 2025 con la verdadera siniestralidad última final del <strong>Accident Year 2024</strong>, la cual el autor conserva de forma controlada como <strong>verdad sintética</strong> en <strong>9.360 millones de USD</strong>. En la fecha de valoración, Mateo e Irene desconocen esta verdad y deben basar sus decisiones exclusivamente en las estimaciones técnicas:</p>
+<ul>
+<li><p><strong>Chain-Ladder Ultimate 2024:</strong> <span class="math inline">\(9.397M\)</span> USD (desviación absoluta de <span class="math inline">\(\mathbf{+0.037M}\)</span> USD respecto de la verdad).</p></li>
+<li><p><strong>Bornhuetter-Ferguson Ultimate 2024:</strong> <span class="math inline">\(9.425M\)</span> USD (desviación absoluta de <span class="math inline">\(\mathbf{+0.065M}\)</span> USD).</p></li>
+<li><p><strong>Expected Loss Ratio Ultimate 2024:</strong> <span class="math inline">\(9.898M\)</span> USD (desviación absoluta de <span class="math inline">\(\mathbf{+0.538M}\)</span> USD, reflejando el fuerte anclaje al priori).</p></li>
+</ul>
+<p>El análisis retrospectivo revela que, al disponer de un Accident Year relativamente maduro a los 24 meses, tanto Chain-Ladder como Bornhuetter-Ferguson utilizan de forma eficiente la información de desarrollo acumulada en el triángulo y se sitúan extraordinariamente cerca de la verdad sintética de la cartera. El método ELR, al permanecer fuertemente anclado al priori de suscripción del 75%, sobreestima de forma sustancial la siniestralidad del periodo al ignorar que las reclamaciones reales de 2024 se están desarrollando por debajo del presupuesto original.</p>
+<p>Este contraste numérico demuestra de manera irrefutable la lección central de la sección: <strong>ningún método de reserva es universalmente correcto por sí mismo; cada uno representa una postura matemática y un peso de credibilidad explícito sobre la información disponible ex ante</strong>.</p>
+</div>
+</div>
+<div id="cierre-y-puente-final-9" class="section level3 hasAnchor">
+<h3>Cierre y Puente Final<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#cierre-y-puente-final-9" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Al concluir esta sección y cerrar el análisis determinista de provisiones para el pasado incompleto, Mateo e Irene han establecido de manera sólida las reservas técnicas necesarias para garantizar la solvencia del portafolio comercial de Meridiano Seguros. Al finalizar las estimaciones de reservas, Lucía y Mateo disponen de la siniestralidad última estimada (<span class="math inline">\(U_i\)</span>) para cada uno de los años de accidentes históricos de la compañía.</p>
+<p>Sin embargo, para fijar la tarifa comercial de la exposición futura del <strong>Accident Year 2027</strong>, la actuaria de Pricing, <strong>Lucía</strong>, se enfrenta a un nuevo dilema metodológico e ineludible: <em>¿podemos utilizar de forma directa estas pérdidas últimas históricas estimadas y dividirlas entre las exposiciones para calcular la tarifa de 2027, o debemos corregir primero los datos históricos para neutralizar las distorsiones por inflación de siniestros (loss trend) y homogeneizar las primas ganadas contables por los cambios históricos de tarifas aplicados en el pasado (premium on-leveling)?</em> <strong>Esta necesidad ineludible de llevar numeradores y denominadores a un mismo nivel económico comparable para la fecha futura de tarificación abre directamente la Section 5.2 - Data Preparation for Ratemaking.</strong></p>
+</div>
+<div id="ejercicios-9" class="section level3 hasAnchor">
+<h3>Ejercicios<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicios-9" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div id="ejercicio-1---cálculo-y-derivación-de-chain-ladder-sobre-un-portafolio-de-transportes" class="section level4 hasAnchor">
+<h4>Ejercicio 1 - Cálculo y derivación de Chain-Ladder sobre un portafolio de transportes<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicio-1---c%C3%A1lculo-y-derivaci%C3%B3n-de-chain-ladder-sobre-un-portafolio-de-transportes" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Un actuario analiza la siniestralidad acumulada reportada de un segmento independiente de transporte de mercancías. La base de datos, valorada al 31 de diciembre de 2025, registra el siguiente triángulo de pérdidas brutas acumuladas incurridas (expresadas en millones de USD):</p>
+<p><span class="math display">\[\mathbf{C} = \begin{pmatrix}
+4.00 &amp; 4.80 &amp; 5.00 \\
+4.20 &amp; 5.04 &amp; - \\
+4.50 &amp; - &amp; -
+\end{pmatrix}\]</span></p>
+<p>Se asume que el desarrollo de siniestros está completamente terminado y maduro a la edad de 36 meses (<span class="math inline">\(F_{36} = 1.0\)</span>).</p>
+<ol style="list-style-type: decimal">
+<li><p>Calcule los factores de desarrollo de edad a edad volumen-ponderados <span class="math inline">\(f_{12-24}\)</span> y <span class="math inline">\(f_{24-36}\)</span> de la cartera, mostrando con total transparencia el numerador y denominador de la fórmula.</p></li>
+<li><p>Construye los factores de desarrollo acumulados <span class="math inline">\(F_{24}\)</span> y <span class="math inline">\(F_{12}\)</span> para proyectar las pérdidas a último.</p></li>
+<li><p>Estime las pérdidas últimas proyectadas (<span class="math inline">\(U_i^{CL}\)</span>) para cada uno de los tres años de accidentes (AY 2023, AY 2024 y AY 2025).</p></li>
+<li><p>Calcule la reserva de siniestros pendientes de Chain-Ladder (<span class="math inline">\(R_i^{CL}\)</span>) para cada año y determine la reserva global requerida para el portafolio de transportes.</p></li>
+<li><p>Explique de forma cualitativa por qué un retraso operativo masivo en el departamento de reclamaciones durante el año 2025 provocaría una subestimación de la reserva final si se aplica Chain-Ladder de forma mecánica.</p></li>
+</ol>
+<p><em>Criterio de éxito para la solución:</em></p>
+<ul>
+<li><p>Factores de edad a edad volumen-ponderados: <span class="math inline">\(f_{12-24} = (4.80 + 5.04) / (4.00 + 4.20) = 9.84 / 8.20 = \mathbf{1.20000}\)</span>; y <span class="math inline">\(f_{24-36} = 5.00 / 4.80 = \mathbf{1.04167}\)</span>.</p></li>
+<li><p>Factores acumulados: <span class="math inline">\(F_{24} = f_{24-36} = \mathbf{1.04167}\)</span>; y <span class="math inline">\(F_{12} = 1.04166667 \times 1.20 = \mathbf{1.25000}\)</span>.</p></li>
+<li><p>Pérdidas últimas proyectadas: <span class="math inline">\(U_{2023}^{CL} = \mathbf{5.00M}\)</span> USD; <span class="math inline">\(U_{2024}^{CL} = 5.04 \times 1.04167 = \mathbf{5.25M}\)</span> USD; y <span class="math inline">\(U_{2025}^{CL} = 4.50 \times 1.25000 = \mathbf{5.625M}\)</span> USD.</p></li>
+<li><p>Reservas individuales: <span class="math inline">\(R_{2023}^{CL} = \mathbf{0}\)</span>; <span class="math inline">\(R_{2024}^{CL} = 5.25 - 5.04 = \mathbf{0.21M}\)</span> USD; y <span class="math inline">\(R_{2025}^{CL} = 5.625 - 4.50 = \mathbf{1.125M}\)</span> USD.</p></li>
+<li><p>Reserva global de Chain-Ladder: <span class="math inline">\(0 + 0.21 + 1.125 = \mathbf{1.335\text{ millones de USD}}\)</span>.</p></li>
+<li><p>El retraso contable en 2025 reduciría artificialmente los 4.50M incurridos observados. CL multiplicaría ese valor distorsionado por el factor de 1.25, subestimando la reserva al interpretar erróneamente la lentitud administrativa como una disminución real de siniestralidad.</p></li>
+</ul>
+</div>
+<div id="ejercicio-2---interpretación-y-balance-informativo-de-bornhuetter-ferguson" class="section level4 hasAnchor">
+<h4>Ejercicio 2 - Interpretación y balance informativo de Bornhuetter-Ferguson<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicio-2---interpretaci%C3%B3n-y-balance-informativo-de-bornhuetter-ferguson" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Para el mismo portafolio de transportes analizado en el Ejercicio 1, suponga que las primas ganadas para los Accident Years inmaduros son de exactamente <span class="math inline">\(\Pi_{2024} = 6.40\)</span> millones de USD y <span class="math inline">\(\Pi_{2025} = 6.80\)</span> millones de USD. La aseguradora asume un priori de siniestralidad esperada técnica del <strong>80%</strong> para todo el periodo.</p>
+<ol style="list-style-type: decimal">
+<li><p>Determine el priori de pérdida última esperado (<span class="math inline">\(U_i^{prior}\)</span>) para AY 2024 y AY 2025 utilizando las primas ganadas y la tasa de pérdida del 80%.</p></li>
+<li><p>Utilizando los factores acumulados del Ejercicio 1, calcule el porcentaje desarrollado (<span class="math inline">\(p_j\)</span>) y el porcentaje unreported pendiente (<span class="math inline">\(1 - p_j\)</span>) para las edades de 12 y 24 meses.</p></li>
+<li><p>Calcule de forma analítica las reservas de Bornhuetter-Ferguson (<span class="math inline">\(R_i^{BF}\)</span>) correspondientes a AY 2024 y AY 2025, así como el costo último proyectado (<span class="math inline">\(U_i^{BF}\)</span>) para ambos años.</p></li>
+<li><p>Compare detalladamente los resultados de reserva de BF con los de Chain-Ladder del Ejercicio 1 para ambos periodos de accidente. Explique físicamente cómo reacciona cada método ante la inmadurez de AY 2025 y por qué Bornhuetter-Ferguson no equivale de forma simplista a un promedio matemático de ELR y Chain-Ladder.</p></li>
+</ol>
+<p><em>Criterio de éxito para la solución:</em></p>
+<ul>
+<li><p>Priori de pérdida última: <span class="math inline">\(U_{2024}^{prior} = 6.40 \times 0.80 = \mathbf{5.12M}\)</span> USD; y <span class="math inline">\(U_{2025}^{prior} = 6.80 \times 0.80 = \mathbf{5.44M}\)</span> USD.</p></li>
+<li><p>Porcentajes de desarrollo: a 24 meses, <span class="math inline">\(p_{24} = 1 / 1.04167 = 96.00\% \implies 1 - p_{24} = \mathbf{4.00\%}\)</span> pendiente; a 12 meses, <span class="math inline">\(p_{12} = 1 / 1.25000 = 80.00\% \implies 1 - p_{12} = \mathbf{20.00\%}\)</span> pendiente.</p></li>
+<li><p>Reserva BF: <span class="math inline">\(R_{2024}^{BF} = 5.12 \times 0.04 = \mathbf{0.2048M}\)</span> USD; y <span class="math inline">\(R_{2025}^{BF} = 5.44 \times 0.20 = \mathbf{1.088M}\)</span> USD.</p></li>
+<li><p>Costo último BF: <span class="math inline">\(U_{2024}^{BF} = 5.04 + 0.2048 = \mathbf{5.2448M}\)</span> USD; y <span class="math inline">\(U_{2025}^{BF} = 4.50 + 1.088 = \mathbf{5.588M}\)</span> USD.</p></li>
+<li><p>Comparación y balance: Para el AY 2025 inmaduro, la reserva BF (1.088M) es inferior a la de CL (1.125M) debido a que el priori técnico de siniestralidad del 80% (5.44M) es inferior al último implícito de CL (5.625M). BF modera la volatilidad de la diagonal joven aplicando el priori esperado únicamente sobre la porción unreported del 20.00%. No es un promedio simple de CL y ELR; es una estructura de ponderación secuencial de información.</p></li>
+</ul>
+</div>
+<div id="ejercicio-3---experimento-de-sensibilidad-ante-shocks-informativos" class="section level4 hasAnchor">
+<h4>Ejercicio 3 - Experimento de sensibilidad ante shocks informativos<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicio-3---experimento-de-sensibilidad-ante-shocks-informativos" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Considere el Accident Year 2025 inmaduro del segmento de transportes analizado en los Ejercicios 1 y 2 (Línea base: <span class="math inline">\(C_{2025} = 4.50M\)</span> USD, <span class="math inline">\(U_{2025}^{prior} = 5.44M\)</span> USD, <span class="math inline">\(F_{12} = 1.25000\)</span>).</p>
+<ol style="list-style-type: decimal">
+<li><p><strong>Shock A (Pérdidas Incurridas):</strong> Suponga que la siniestralidad acumulada observada en el triángulo de AY 2025 a los 12 meses aumenta de forma inmediata en <strong>+0.30 millones de USD</strong> (pasando de 4.50 a <strong>4.80 millones de USD</strong>), manteniendo fijos todos los demás factores y supuestos. Calcule la nueva reserva proyectada y el nuevo costo último de AY 2025 bajo los tres métodos: ELR (con prior de 5.44M), Chain-Ladder (con <span class="math inline">\(F_{12} = 1.25\)</span>) y Bornhuetter-Ferguson.</p></li>
+<li><p><strong>Shock B (Priori Tarifario):</strong> Suponga que, manteniendo las pérdidas incurridas observadas originales en 4.50 millones, Mateo e Irene deciden incrementar el priori de pérdida esperado de AY 2025 en un <strong>+10%</strong> de forma absoluta (pasando de 5.44 a <strong>5.984 millones de USD</strong>). Calcule la nueva reserva proyectada y el nuevo costo último bajo los tres métodos.</p></li>
+<li><p>Interprete detalladamente la dirección y magnitud del cambio de la reserva para cada método ante ambos experimentos de sensibilidad, desarmando la intuición errónea de que un aumento en lo observado siempre disminuye de manera mecánica la reserva técnica pendiente.</p></li>
+</ol>
+<p><em>Criterio de éxito para la solución:</em></p>
+<ul>
+<li><p><strong>Shock A (Pérdidas Incurridas <span class="math inline">\(+0.30M\)</span>):</strong></p>
+<ul>
+<li><p><em>ELR:</em> Ultimate se mantiene fijo en <strong>5.44M</strong> USD. Reserva disminuye linealmente: <span class="math inline">\(R = 5.44 - 4.80 = \mathbf{0.64M}\)</span> USD (cambio de <span class="math inline">\(\mathbf{-0.30M}\)</span> USD).</p></li>
+<li><p><em>Chain-Ladder:</em> Ultimate se incrementa a <span class="math inline">\(4.80 \times 1.25 = \mathbf{6.00M}\)</span> USD (cambio de <span class="math inline">\(+0.375M\)</span> USD). Reserva se incrementa a <span class="math inline">\(4.80 \times 0.25 = \mathbf{1.20M}\)</span> USD (cambio de <span class="math inline">\(\mathbf{+0.075M}\)</span> USD).</p></li>
+<li><p><em>Bornhuetter-Ferguson:</em> Reserva se mantiene estrictamente fija en <strong>1.088M</strong> USD. Ultimate se incrementa linealmente a <span class="math inline">\(4.80 + 1.088 = \mathbf{5.888M}\)</span> USD (cambio de <span class="math inline">\(\mathbf{+0.30M}\)</span> USD).</p></li>
+</ul></li>
+<li><p><strong>Shock B (Priori Tarifario <span class="math inline">\(+10\%\)</span> / <span class="math inline">\(+0.544M\)</span>):</strong></p>
+<ul>
+<li><p><em>ELR:</em> Ultimate se incrementa a <strong>5.984M</strong> USD (cambio de <span class="math inline">\(+0.544M\)</span> USD). Reserva se incrementa a <span class="math inline">\(5.984 - 4.50 = \mathbf{1.484M}\)</span> USD (cambio de <span class="math inline">\(\mathbf{+0.544M}\)</span> USD).</p></li>
+<li><p><em>Chain-Ladder:</em> Ultimate se mantiene fijo en <strong>5.625M</strong> USD; reserva se mantiene fija en <strong>1.125M</strong> USD (cambio de <strong>0</strong>).</p></li>
+<li><p><em>Bornhuetter-Ferguson:</em> Reserva absorbe el shock únicamente sobre la porción unreported del 20.00%: <span class="math inline">\(5.984 \times 0.20 = \mathbf{1.1968M}\)</span> USD (cambio de <span class="math inline">\(\mathbf{+0.1088M}\)</span> USD). Ultimate se incrementa a <span class="math inline">\(4.50 + 1.1968 = \mathbf{5.6968M}\)</span> USD (cambio de <span class="math inline">\(+0.1088M\)</span> USD).</p></li>
+</ul></li>
+<li><p><strong>Interpretación:</strong> La intuición de que un aumento en lo observado disminuye de manera mecánica la reserva técnica solo es cierta para el método ELR, el cual tiene un techo de costo último preestablecido. En Chain-Ladder, al multiplicar las pérdidas acumuladas por un factor acumulado fijo superior a la unidad, un incremento en la diagonal se amplifica y eleva tanto el último como la reserva. En Bornhuetter-Ferguson, la reserva permanece inalterada ante cambios en lo observado debido a que la siniestralidad emergente no altera el volumen técnico estimado para la cola inmadura.</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div id="data-preparation-for-ratemaking" class="section level2 hasAnchor">
+<h2>5.2 - Data Preparation for Ratemaking<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#data-preparation-for-ratemaking" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<blockquote>
+<p><em>El mismo riesgo mira hacia atrás y hacia adelante</em></p>
+</blockquote>
+<div id="el-ratio-de-siniestralidad-crudo-es-una-ilusión-temporal-y-operativa" class="section level3 hasAnchor">
+<h3>5.2.1 El ratio de siniestralidad crudo es una ilusión temporal y operativa<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-ratio-de-siniestralidad-crudo-es-una-ilusi%C3%B3n-temporal-y-operativa" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>En el análisis de suficiencia tarifaria, el actuario busca determinar si las primas que se recaudarán en el futuro serán suficientes para financiar las pérdidas esperadas, los gastos operativos y el margen de ganancia de la compañía. Para iniciar este proceso en <strong>Meridiano Seguros</strong>, la actuaria de Pricing, <strong>Lucía</strong>, decide evaluar la experiencia del Accident Year 2025.</p>
+<p>Al revisar los registros brutos de la compañía al <strong>31 de diciembre de 2025</strong>, Lucía observa que el subportafolio de seguros comerciales de daños registra pérdidas acumuladas incurridas por un importe de <strong>8.25 millones de USD</strong>. Por su parte, la prima ganada contable acumulada durante ese mismo periodo asciende a <strong>13.789125 millones de USD</strong>. Al realizar una división directa entre ambas cifras contables, Lucía obtiene un ratio de siniestralidad bruto (<em>raw loss ratio</em>) de:</p>
+<p><span class="math display">\[\text{Raw Loss Ratio}_{2025} = \frac{8.25\text{ millones de USD}}{13.789125\text{ millones de USD}} \approx 59.83\%\]</span></p>
+<p>Satisfecha con este resultado preliminar, Lucía comenta a la actuaria jefa, <strong>Irene</strong>: <em>«Nuestra siniestralidad en el año de accidentes 2025 se ubica holgadamente por debajo de nuestro presupuesto técnico del 75%. Esto sugiere que las tarifas vigentes son altamente rentables y que disponemos de un margen cómodo para competir en el mercado el próximo año»</em>.</p>
+<p>Irene, sin embargo, frena el entusiasmo con una advertencia de comparabilidad fundamental: <em>«Tu cálculo del 59.83% es aritméticamente impecable, Lucía, pero es metodológicamente inútil para tomar decisiones de precios hacia el futuro. Ese número mezcla tres mundos económicos incompatibles en el tiempo. Las pérdidas de 8.25 millones de USD corresponden a un año de accidentes sumamente inmaduro, valorado a apenas 12 meses de desarrollo. Las primas de 13.789 millones de USD se ganaron bajo una tarifa promedio que ya no es la que cobramos hoy. Y la tarifa técnica que pretendemos diseñar entrará en vigor el <strong>1 de enero de 2027</strong> para dar cobertura a riesgos cuya fecha media de pérdidas se situará a mediados de ese año. Si calculas tus tarifas con ratios crudos, subestimarás sistemáticamente el costo real y pondrás en riesgo la solvencia de la compañía»</em>.</p>
+<p>Este intercambio ilustra el dilema central de la preparación de datos para tarifas (<em>Ratemaking</em>): <strong>el mismo riesgo que Reserving analiza hacia atrás para cuantificar obligaciones pendientes, Pricing debe proyectarlo hacia adelante para estimar el costo de la exposición futura</strong>. Para lograr que los datos históricos del pasado sirvan como una base defendible para el futuro, el actuario debe aplicar de manera disciplinada tres ajustes correctivos secuenciales sobre las pérdidas y las primas: <strong>desarrollo, tendencia y puesta a nivel</strong>.</p>
+</div>
+<div id="el-ajuste-por-desarrollo-traduce-la-inmadurez-de-la-diagonal-en-escala-última" class="section level3 hasAnchor">
+<h3>5.2.2 El ajuste por desarrollo traduce la inmadurez de la diagonal en escala última<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-ajuste-por-desarrollo-traduce-la-inmadurez-de-la-diagonal-en-escala-%C3%BAltima" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>El primer desajuste que debe corregirse en el numerador del ratio de siniestralidad es la inmadurez de las pérdidas históricas. Como se analizó en el bloque de reservas, los siniestros ocurridos durante un año de accidentes tardan meses o años en reportarse, liquidarse y registrarse por completo en los sistemas de la aseguradora. Utilizar la siniestralidad observada en la última diagonal del triángulo de pérdidas (8.25 millones de USD para el Accident Year 2025) ignoraría los siniestros que ya ocurrieron pero que aún no han sido reportados (IBNR) o cuyo costo estimado individual sufrirá incrementos futuros.</p>
+<p>Para neutralizar este sesgo de inmadurez, el actuario de Pricing recurre a los factores de desarrollo acumulados (<em>Cumulative Development Factors</em>, <span class="math inline">\(F_j\)</span>) calculados mediante el método Chain-Ladder en el departamento de Reservas. El actuario de Reservas, <strong>Mateo</strong>, proporciona a Lucía el factor acumulado de desarrollo de 12 a 60 meses, el cual ha sido auditado y congelado en:</p>
+<p><span class="math display">\[F_{12} = 1.19053\]</span></p>
+<p>Este factor representa que, bajo la inercia histórica de la cartera de Meridiano Seguros, las pérdidas acumuladas incurridas registradas a los 12 meses de edad deben multiplicarse por aproximadamente 1.19053 para alcanzar su escala última estimada a los 60 meses de madurez.</p>
+<p>Al aplicar este ajuste correctivo, Lucía calcula el costo último estimado (<em>estimated ultimate loss</em>, <span class="math inline">\(U_{2025}\)</span>) para el Accident Year 2025:</p>
+<p><span class="math display">\[U_{2025} = C_{2025,12} \times F_{12} = 8.25\text{ millones de USD} \times 1.19053445 = \mathbf{9.821909\text{ millones de USD}}\]</span></p>
+<p>Este ajuste de desarrollo modifica radicalmente la perspectiva del Accident Year 2025: <strong>no altera los siniestros reales que ya ocurrieron en el mundo físico, sino que corrige la insuficiencia informativa de la diagonal más joven del triángulo</strong>.</p>
+<p>Si Lucía recalculara el ratio de siniestralidad de 2025 utilizando únicamente esta corrección por desarrollo, observaría que el ratio real sube de forma abrupta:</p>
+<p><span class="math display">\[\text{Loss Ratio Desarrollado}_{2025} = \frac{9.821909\text{ millones de USD}}{13.789125\text{ millones de USD}} \approx \mathbf{71.23\%}\]</span></p>
+<p>Este ratio del 71.23%, aunque es significativamente más realista que el 59.83% inicial, sigue siendo insuficiente para la tarificación prospectiva. El numerador ahora representa pérdidas últimas estimadas, pero estas siguen estando expresadas al nivel de costo promedio del año 2025. Además, el denominador sigue registrando primas cobradas bajo tarifas antiguas.</p>
+</div>
+<div id="la-tendencia-de-costo-proyecta-la-severidad-y-frecuencia-hacia-el-futuro-económico" class="section level3 hasAnchor">
+<h3>5.2.3 La tendencia de costo proyecta la severidad y frecuencia hacia el futuro económico<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-tendencia-de-costo-proyecta-la-severidad-y-frecuencia-hacia-el-futuro-econ%C3%B3mico" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Una vez que las pérdidas históricas se han proyectado a su escala última estimada (resolviendo el problema de la <em>madurez</em>), el actuario debe abordar el segundo ajuste fundamental: la <strong>tendencia de pérdidas</strong> (<em>loss trend</em>). Mientras que el desarrollo se desplaza de forma vertical a lo largo de las columnas del triángulo de pérdidas para capturar la emergencia temporal de los siniestros, la tendencia se desplaza de forma horizontal en el tiempo calendario para capturar los cambios en el entorno económico general.</p>
+<p>La tendencia de pérdidas se compone de dos fuerzas aleatorias e independientes que actúan de manera multiplicativa sobre el costo de pérdida esperado (<em>expected loss cost</em>):</p>
+<ol style="list-style-type: decimal">
+<li><p><strong>La tendencia de severidad (<em>severity trend</em>, <span class="math inline">\(t_s\)</span>):</strong> Mide el cambio anual promedio en el costo individual de cada siniestro, impulsado principalmente por la inflación de reparaciones, costos de construcción y cambios tecnológicos. Para Meridiano Seguros, esta tendencia se fija en un <strong>6.0% anual</strong> (<span class="math inline">\(1 + t_s = 1.06\)</span>).</p></li>
+<li><p><strong>La tendencia de frecuencia (<em>frequency trend</em>, <span class="math inline">\(t_f\)</span>):</strong> Mide el cambio anual promedio en el número esperado de siniestros por unidad de exposición, impulsado por cambios en las medidas de seguridad, hábitos de los asegurados o el clima. Se fija en un <strong>1.0% anual</strong> (<span class="math inline">\(1 + t_f = 1.01\)</span>).</p></li>
+</ol>
+<p>La tasa de tendencia combinada para el costo de pérdidas se obtiene multiplicando ambos factores de cambio anuales:</p>
+<p><span class="math display">\[1 + t_{\text{combined}} = (1 + t_s) \times (1 + t_f) = 1.06 \times 1.01 = 1.0706 \implies \mathbf{7.06\% \text{ anual}}\]</span></p>
+<p>Es un requisito de rigor técnico advertir que <strong>la tendencia combinada no es la suma aritmética simple de ambas tasas (<span class="math inline">\(6\% + 1\% = 7\%\)</span>)</strong>. El término cruzado del <span class="math inline">\(0.06\%\)</span> (<span class="math inline">\(0.06 \times 0.01\)</span>) representa matemáticamente la interacción de que los nuevos siniestros incrementales también estarán sujetos a la inflación de costo individual, un efecto acumulativo que el actuario debe preservar.</p>
+<p>Para proyectar este costo de pérdida esperado hacia el periodo prospectivo futuro, Lucía debe determinar el <strong>periodo de tendencia</strong> (<span class="math inline">\(n\)</span>). Las pólizas que se suscriban bajo la nueva tarifa comenzarán a emitirse de manera uniforme a partir del <strong>1 de enero de 2027</strong> durante un año completo de vigencia. Bajo la hipótesis de suscripción y ganancia uniforme, la fecha media de pérdidas de este periodo prospectivo futuro se sitúa exactamente en el <strong>1 de julio de 2027</strong>.</p>
+<p>Por su parte, el costo de pérdida base de referencia (<em>base loss cost</em>) de Meridiano Seguros se sitúa en <strong>780 USD por exposición</strong>. Este valor se trata en este modelo como el <em>selected base loss cost</em> ya expresado en la base económica cuya fecha media de siniestralidad canónica corresponde al <strong>1 de julio de 2025</strong>, de modo que sobre él solo resta aplicar el desplazamiento por tendencia hasta el nivel económico prospectivo.</p>
+<p>La distancia temporal entre el nivel económico de referencia (1 de julio de 2025) y el nivel económico futuro de tarificación (1 de julio de 2027) es de exactamente <strong>2.0 años</strong>. Aplicando el factor de tendencia acumulado de forma compuesta durante este periodo de dos años, Lucía calcula el costo de pérdida proyectado (<span class="math inline">\(LC_{\text{projected}}\)</span>):</p>
+<p><span class="math display">\[LC_{\text{projected}} = LC_{\text{base}} \times (1 + t_{\text{combined}})^n = 780 \times (1.0706)^2 = 780 \times 1.146184 = \mathbf{894.02\text{ USD por exposición}}\]</span></p>
+<p>Nótese el efecto del compounding: el incremento acumulado del costo de pérdida esperado en dos años es del <strong>14.62%</strong>, una cifra superior al incremento lineal simple del 14.12% (<span class="math inline">\(7.06\% \times 2\)</span>).</p>
+</div>
+<div id="la-premium-on-leveling-reconstruye-los-ingresos-bajo-la-estructura-tarifaria-actual" class="section level3 hasAnchor">
+<h3>5.2.4 La premium on-leveling reconstruye los ingresos bajo la estructura tarifaria actual<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-premium-on-leveling-reconstruye-los-ingresos-bajo-la-estructura-tarifaria-actual" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Habiendo ajustado el numerador del ratio mediante desarrollo y tendencia, el actuario debe concentrarse en el denominador tarifario: las primas ganadas históricas. Si una aseguradora ha modificado sus tarifas de precios en el pasado, dos años calendario con el mismo número exacto de pólizas expuestas registrarán primas ganadas contables distintas únicamente debido al cambio tarifario. Para aislar la experiencia de riesgo de estos cambios comerciales, las primas ganadas históricas deben llevarse al <strong>nivel tarifario actual</strong> (<em>premium on-leveling</em>).</p>
+<p>El historial de cambios tarifarios aplicados por Meridiano Seguros sobre su tarifa base original de <strong>1,000 USD por exposición</strong> es el siguiente:</p>
+<ul>
+<li><p><strong>1 de enero de 2023:</strong> Incremento del <strong>+3%</strong> <span class="math inline">\(\implies\)</span> Tarifa de 1,030.00 USD.</p></li>
+<li><p><strong>1 de julio de 2024:</strong> Incremento del <strong>+5%</strong> <span class="math inline">\(\implies\)</span> Tarifa de 1,081.50 USD.</p></li>
+<li><p><strong>1 de julio de 2025:</strong> Incremento del <strong>+4%</strong> <span class="math inline">\(\implies\)</span> Tarifa de <strong>1,124.76 USD</strong>.</p></li>
+</ul>
+<p>La tarifa de <strong>1,124.76 USD</strong> representa el nivel tarifario vigente al <strong>31 de diciembre de 2025</strong> (<em>current rate level</em>), y constituye el estándar de referencia para homogeneizar las primas de la compañía.</p>
+<p>Bajo el supuesto de ganancia y suscripción uniforme a lo largo de cada año calendario (<em>uniform earning</em>), el impacto de cualquier cambio de tarifa implementado a mitad de año se distribuye linealmente (50% en el año de cambio y 50% en el año siguiente). Las tarifas promedio ganadas anuales (<span class="math inline">\(\bar{r}_i\)</span>) se calculan como:</p>
+<ul>
+<li><p><strong>AY 2021 y AY 2022:</strong> No registran cambios <span class="math inline">\(\implies \bar{r}_{2021} = \bar{r}_{2022} = \mathbf{1,000.00\text{ USD}}\)</span>.</p></li>
+<li><p><strong>AY 2023:</strong> Cambio del +3% efectivo el 1 de enero <span class="math inline">\(\implies \bar{r}_{2023} = \mathbf{1,030.00\text{ USD}}\)</span>.</p></li>
+<li><p><strong>AY 2024:</strong> Cambio del +5% el 1 de julio <span class="math inline">\(\implies \bar{r}_{2024} = (1,030.00 + 1,081.50) / 2 = \mathbf{1,055.75\text{ USD}}\)</span>.</p></li>
+<li><p><strong>AY 2025:</strong> Cambio del +4% el 1 de julio <span class="math inline">\(\implies \bar{r}_{2025} = (1,081.50 + 1,124.76) / 2 = \mathbf{1,103.13\text{ USD}}\)</span>.</p></li>
+</ul>
+<p>Para llevar las primas históricas contables al nivel de tarifa actual de 1,124.76 USD, calculamos el <strong>factor on-level</strong> (<span class="math inline">\(OLF_i\)</span>) dividiendo la tarifa actual entre la tarifa promedio ganada de cada año:</p>
+<p><span class="math display">\[OLF_i = \frac{r_{\text{current}}}{\bar{r}_i} = \frac{1,124.76}{\bar{r}_i}\]</span></p>
+<p>Multiplicando las primas ganadas contables nominales (<span class="math inline">\(\Pi_i\)</span>) por estos factores, obtenemos las primas homogeneizadas a nivel de tarifa actual (<span class="math inline">\(\Pi_i^{OL}\)</span>):</p>
+<ul>
+<li><p><strong>AY 2021:</strong> <span class="math inline">\(\Pi_{2021}^{OL} = 11.500\text{M USD} \times \left(\frac{1,124.76}{1,000.00}\right) = 11.500\text{M} \times 1.12476 = \mathbf{12.934740\text{ M USD}}\)</span>.</p></li>
+<li><p><strong>AY 2022:</strong> <span class="math inline">\(\Pi_{2022}^{OL} = 11.900\text{M USD} \times \left(\frac{1,124.76}{1,000.00}\right) = 11.900\text{M} \times 1.12476 = \mathbf{13.384644\text{ M USD}}\)</span>.</p></li>
+<li><p><strong>AY 2023:</strong> <span class="math inline">\(\Pi_{2023}^{OL} = 12.360\text{M USD} \times \left(\frac{1,124.76}{1,030.00}\right) = 12.360\text{M} \times 1.09200 = \mathbf{13.497120\text{ M USD}}\)</span>.</p></li>
+<li><p><strong>AY 2024:</strong> <span class="math inline">\(\Pi_{2024}^{OL} = 13.196875\text{M USD} \times \left(\frac{1,124.76}{1,055.75}\right) = 13.196875\text{M} \times 1.06537 = \mathbf{14.059500\text{ M USD}}\)</span>.</p></li>
+<li><p><strong>AY 2025:</strong> <span class="math inline">\(\Pi_{2025}^{OL} = 13.789125\text{M USD} \times \left(\frac{1,124.76}{1,103.13}\right) = 13.789125\text{M} \times 1.01961 = \mathbf{14.059500\text{ M USD}}\)</span>.</p></li>
+</ul>
+<p><em>Comprobación de Consistencia Aritmética:</em> En un modelo on-level perfectamente calibrado, la prima puesta a nivel actual debe ser idéntica al producto de la exposición del periodo por la tarifa de cierre:</p>
+<p><span class="math display">\[\Pi_i^{OL} = E_i \times r_{\text{current}} = 12,500 \times 1,124.76 = \mathbf{14,059,500\text{ USD}}\]</span></p>
+<p>Lo cual coincide de forma exacta con la prima on-level calculada para el Accident Year 2025.</p>
+<p>Al aplicar de forma conjunta los ajustes de desarrollo y de on-leveling sobre la experiencia del <strong>AY 2025</strong>, Lucía calcula con total exactitud el ratio de siniestralidad ajustado al nivel técnico actual de cierre de la compañía:</p>
+<p><span class="math display">\[\text{Loss Ratio Desarrollado y Puesto a Nivel}_{2025} = \frac{U_{2025}}{\Pi_{2025}^{OL}} = \frac{9.821909\text{ millones de USD}}{14.059500\text{ millones de USD}} \approx \mathbf{69.86\%}\]</span></p>
+<p>Este ratio del 69.86% representa la verdadera siniestralidad histórica ajustada: <strong>revela que si las condiciones de siniestros de 2025 se repitieran, pero cobrando la tarifa que hoy cobramos, Meridiano Seguros consumiría un 69.86% de su prima en pagar reclamaciones estimadas de escala última, casi 10 puntos porcentuales más que la ilusión del 59.83% inicial</strong>.</p>
+<p>Con los tres ajustes ya desarrollados, conviene consolidar en una sola vista que cada uno resuelve un problema distinto y responde una pregunta distinta, de modo que nunca deban intercambiarse entre sí:</p>
+<table>
+<colgroup>
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Ajuste</th>
+<th align="left">Se aplica principalmente a</th>
+<th align="left">Problema que corrige</th>
+<th align="left">Pregunta que responde</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left"><strong>Desarrollo</strong> (<em>development</em>)</td>
+<td align="left">Pérdidas</td>
+<td align="left">Inmadurez de la diagonal</td>
+<td align="left">¿Cuánto de la pérdida histórica todavía no ha emergido?</td>
+</tr>
+<tr class="even">
+<td align="left"><strong>Tendencia</strong> (<em>trend</em>)</td>
+<td align="left">Costo de pérdida</td>
+<td align="left">Tiempo económico</td>
+<td align="left">¿Qué nivel de costo esperamos en el periodo futuro?</td>
+</tr>
+<tr class="odd">
+<td align="left"><strong>Puesta a nivel</strong> (<em>on-leveling</em>)</td>
+<td align="left">Primas</td>
+<td align="left">Cambios de tarifa históricos</td>
+<td align="left">¿Qué prima habría generado la misma exposición al nivel de tarifa actual?</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="la-estructura-de-gastos-fijos-y-variables-prohíbe-el-recargo-porcentual-simple" class="section level3 hasAnchor">
+<h3>5.2.5 La estructura de gastos fijos y variables prohíbe el recargo porcentual simple<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-estructura-de-gastos-fijos-y-variables-proh%C3%ADbe-el-recargo-porcentual-simple" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Una vez que los componentes de costo esperado de pérdidas han sido adecuadamente homogeneizados, el actuario debe incorporar los gastos operativos de Meridiano Seguros. Una estructura de gastos actuarial disciplinada prohíbe tratar todos los costos operativos de manera porcentual, exigiendo clasificar los gastos según su comportamiento financiero:</p>
+<ol style="list-style-type: decimal">
+<li><p><strong>Gastos Fijos (<em>Fixed Expenses</em>, <span class="math inline">\(FE\)</span>):</strong> Se comportan de manera aditiva por unidad de exposición, independientemente de la prima final cobrada, cubriendo costos de administración de pólizas, sistemas y mantenimiento básico. Para Meridiano, se fijan en exactamente <strong>60 USD por exposición</strong>.</p></li>
+<li><p><strong>Gastos Variables (<em>Variable Expenses</em>, <span class="math inline">\(v\)</span>):</strong> Varían de manera directamente proporcional a la prima final de venta, cubriendo comisiones de agentes e intermediarios y recargos por impuestos sobre primas. Para Meridiano, consumen el <strong>18% de la prima</strong> (<span class="math inline">\(v = 0.18\)</span>).</p></li>
+<li><p><strong>Provisión de Ganancia y Contingencias (<span class="math inline">\(q\)</span>):</strong> El margen técnico esperado que la compañía decide retener para financiar posibles desviaciones catastróficas y rentabilidad. Para Meridiano, se fija en el <strong>5% de la prima</strong> (<span class="math inline">\(q = 0.05\)</span>).</p></li>
+</ol>
+<p>Al combinar los gastos variables (<span class="math inline">\(18\%\)</span>) y la provisión de ganancia (<span class="math inline">\(5\%\)</span>), definimos la <strong>fracción admisible para pérdidas y gastos fijos</strong> (<em>permissible fraction</em>):</p>
+<p><span class="math display">\[\text{Fracción Admisible} = 1 - v - q = 1 - 0.18 - 0.05 = \mathbf{0.77 \quad (77\% \text{ del precio final})}\]</span></p>
+<p>Esto significa algebraicamente que, de cada dólar que Meridiano Seguros recaude por concepto de prima técnica final, exactamente <strong>77 centavos</strong> deben quedar libres y disponibles para financiar exclusivamente las pérdidas proyectadas y los gastos fijos de la póliza.</p>
+<div id="la-intuición-que-falla---el-recargo-porcentual-simple-subfinancia-la-operación" class="section level4 hasAnchor">
+<h4>La intuición que falla - El recargo porcentual simple subfinancia la operación<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-intuici%C3%B3n-que-falla---el-recargo-porcentual-simple-subfinancia-la-operaci%C3%B3n" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Es una exigencia metodológica desarmar la intuición errónea de que los gastos de Meridiano Seguros (18% de comisiones y 5% de margen de ganancia) pueden financiarse simplemente aplicando un recargo porcentual directo del <strong>23%</strong> sobre la suma de costos proyectados.</p>
+<p>Supongamos por un momento que un analista junior suma las pérdidas esperadas (894.02 USD) y los gastos fijos (60 USD), obteniendo un costo combinado de <strong>954.02 USD por exposición</strong>. Si este analista aplicara de forma ingenua el recargo porcentual simple multiplicando ese costo por <span class="math inline">\(1.23\)</span>, indicaría una tarifa final de:</p>
+<p><span class="math display">\[\text{Tarifa Errónea} = 954.02 \times 1.23 = \mathbf{1,173.45\text{ USD}}\]</span></p>
+<p>El error financiero de este procedimiento radica en que <strong>las comisiones de agentes (18%) y la provisión de ganancia (5%) no se calculan sobre el costo de pérdidas, sino sobre el precio de venta final de la póliza</strong>. Si Meridiano Seguros cobrara la tarifa errónea de 1,173.45 USD, el sistema contable deduciría de manera automática el 18% para pagar comisiones (211.22 USD) y el 5% para la provisión técnica de ganancia (58.67 USD).</p>
+<p>La cantidad neta residual disponible para pagar los siniestros y los gastos fijos de operación sería de:</p>
+<p><span class="math display">\[\text{Fondo Disponible Residual} = 1,173.45 \times (1 - 0.18 - 0.05) = 1,173.45 \times 0.77 = \mathbf{903.56\text{ USD}}\]</span></p>
+<p>Al contrastar esta cifra disponible con la necesidad real de financiamiento del portafolio (954.02 USD), se observa un déficit financiero insalvable:</p>
+<p><span class="math display">\[\text{Déficit de Financiamiento} = 903.56 - 954.02 = \mathbf{-50.46\text{ USD por exposición}}\]</span></p>
+<p>Este comportamiento demuestra matemáticamente que los gastos variables y la provisión de ganancia funcionan de manera aditiva en el denominador tarifario, comportándose como un factor reductor del denominador y no como un multiplicador aditivo del numerador. Para financiar correctamente estos gastos, la suma de pérdidas y gastos fijos debe dividirse entre la fracción admisible del 77%, un desarrollo matemático que se explorará en la siguiente sección.</p>
+</div>
+</div>
+<div id="cierre-y-puente-final-10" class="section level3 hasAnchor">
+<h3>Cierre y Puente Final<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#cierre-y-puente-final-10" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Al concluir la fase de preparación de datos, Lucía ha logrado homogeneizar todas las variables necesarias para el diseño tarifario del Accident Year 2027. Las pérdidas históricas inmaduras han sido proyectadas a su escala última mediante los factores de desarrollo Chain-Ladder. El costo de pérdida base de 780 USD se ha proyectado compuesto por dos años de tendencia combinada de severidad y frecuencia, arrojando una base prospectiva de <strong>894.02 USD por exposición</strong>.</p>
+<p>Por su parte, las primas ganadas contables nominales se han homogeneizado bajo el nivel tarifario actual de cierre de la aseguradora, establecido en <strong>1,124.76 USD por exposición</strong>. Los gastos fijos se proyectan de forma aditiva en <strong>60 USD por exposición</strong>, mientras que la fracción admisible para financiar estos costos combinados se sitúa en el <strong>77%</strong> de la prima de venta final.</p>
+<p>Hasta este punto, Lucía dispone de todos los ingredientes económicos preparados sobre una base temporal y económica perfectamente compatible. Sin embargo, la decisión de tarificación técnica sigue sin resolverse: <em>¿de qué manera combinamos estos ingredientes de costo esperado y gastos fijos para calcular la prima técnica final en dólares por exposición? ¿Y cómo expresamos esta misma necesidad de financiamiento de forma porcentual mediante ratios sobre la prima ganada histórica puesta a nivel actual para determinar la suficiencia técnica de las tarifas de Meridiano Seguros?</em> <strong>Esta necesidad ineludible de calcular la tarifa final e interpretar la variación de precios mediante dos formulaciones algebraicas equivalentes abre directamente la Section 5.3 - Ratemaking: Loss Cost and Loss Ratio Methods.</strong></p>
+</div>
+<div id="ejercicios-10" class="section level3 hasAnchor">
+<h3>Ejercicios<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicios-10" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div id="ejercicio-1---ajuste-por-desarrollo-y-tendencia-compuesta-de-pérdidas" class="section level4 hasAnchor">
+<h4>Ejercicio 1 - Ajuste por desarrollo y tendencia compuesta de pérdidas<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicio-1---ajuste-por-desarrollo-y-tendencia-compuesta-de-p%C3%A9rdidas" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Un actuario de Meridiano Seguros prepara los datos históricos del Accident Year 2025 para una revisión de tarifas del portafolio comercial. A la fecha de valoración al 31 de diciembre de 2025, el portafolio comercial registra pérdidas acumuladas incurridas por un importe de <strong>8.25 millones de USD</strong> a la edad de 12 meses de desarrollo. El actuario de Reservas confirma que el factor de desarrollo Chain-Ladder acumulado de 12 a 60 meses es de exactamente <span class="math inline">\(F_{12} = 1.19053445\)</span>.</p>
+<p>La compañía asume de manera estable una tendencia anual de severidad del <strong>6.0%</strong> y una tendencia anual de frecuencia del <strong>1.0%</strong>. El periodo de tendencia de pérdidas establecido desde la fecha de experiencia hasta el periodo prospectivo futuro es de exactamente <strong>2.0 años</strong>.</p>
+<ol style="list-style-type: decimal">
+<li><p>Calcule el costo último estimado (<span class="math inline">\(U_{2025}\)</span>) para el Accident Year 2025 aplicando de forma precisa el ajuste de desarrollo Chain-Ladder sobre las pérdidas incurridas acumuladas observadas a 12 meses.</p></li>
+<li><p>Deduzca de manera analítica la tasa de tendencia anual combinada para el costo de pérdida esperado, demostrando por qué no coincide con la suma de las tasas de frecuencia y severidad.</p></li>
+<li><p>Calcule el factor de tendencia acumulado compuesto para el periodo de dos años y utilícelo para proyectar las pérdidas últimas estimadas del Accident Year 2025 hacia el nivel económico del periodo prospectivo futuro.</p></li>
+<li><p><em>Reconciliación y etiquetado:</em> Presente una tabla donde asigne de forma explícita a cada una de las cantidades calculadas en los incisos anteriores una base de fecha de valoración, una fecha media de nivel económico y un estado de madurez de desarrollo de pérdidas.</p></li>
+</ol>
+<p><em>Criterio de éxito para la solución:</em></p>
+<ul>
+<li><p>Cálculo del costo último exacto: <span class="math inline">\(U_{2025} = 8.25 \times 1.19053445 = \mathbf{9.821909\text{ millones de USD}}\)</span>.</p></li>
+<li><p>Cálculo de la tendencia combinada anual exacto: <span class="math inline">\(1.06 \times 1.01 - 1 = 1.0706 \implies \mathbf{7.06\% \text{ anual}}\)</span>.</p></li>
+<li><p>Cálculo del factor de tendencia de dos años: <span class="math inline">\((1.0706)^2 = \mathbf{1.14618436}\)</span>.</p></li>
+<li><p>Pérdidas proyectadas a último y ajustadas por tendencia para el AY 2025: <span class="math inline">\(9.821909 \times 1.14618436 = \mathbf{11.257718\text{ millones de USD}}\)</span> (redondeado a 11.258M).</p></li>
+<li><p>La tabla de reconciliación debe etiquetar de forma rigurosa la base de cada cifra (e.g. 8.25M = pérdidas incurridas observadas a 12 meses de desarrollo, AY 2025, nivel de costo nominal de 2025; 11.258M = pérdidas últimas estimadas desarrolladas a 60 meses, AY 2025, proyectadas al nivel de costo del 1 de julio de 2027).</p></li>
+</ul>
+</div>
+<div id="ejercicio-2---reconstrucción-de-primas-e-ingresos-homogeneizados-al-nivel-actual" class="section level4 hasAnchor">
+<h4>Ejercicio 2 - Reconstrucción de primas e ingresos homogeneizados al nivel actual<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicio-2---reconstrucci%C3%B3n-de-primas-e-ingresos-homogeneizados-al-nivel-actual" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>La tabla de suscripción histórica de Meridiano Seguros registra para el Accident Year 2025 una exposición de exactamente <strong>12,500 pólizas expuestas</strong> (<em>policy-years</em>) y una prima ganada contable acumulada nominal de <strong>13.789125 millones de USD</strong>. Los registros tarifarios muestran que la tarifa base original era de 1,000 USD por exposición y que se aplicaron tres incrementos acumulativos: un +3% el 1 de enero de 2023, un +5% el 1 de julio de 2024 y un +4% el 1 de julio de 2025. Se asume una ganancia y suscripción uniforme del negocio a lo largo de cada año calendario.</p>
+<ol style="list-style-type: decimal">
+<li><p>Deduzca de manera multiplicativa el nivel de tarifa actual vigente de cierre (<span class="math inline">\(r_{\text{current}}\)</span>) al 31 de diciembre de 2025.</p></li>
+<li><p>Calcule la tarifa promedio anual ganada (<span class="math inline">\(\bar{r}_{2025}\)</span>) para el año calendario 2025 bajo la hipótesis de ganancia uniforme de los cambios tarifarios a mitad de año.</p></li>
+<li><p>Calcule con precisión decimal el factor on-level (<span class="math inline">\(OLF_{2025}\)</span>) aplicable a las primas del Accident Year 2025.</p></li>
+<li><p>Calcule la prima ganada homogeneizada al nivel actual (<span class="math inline">\(\Pi_{2025}^{OL}\)</span>) para el Accident Year 2025 multiplicando la prima ganada contable acumulada por el factor on-level.</p></li>
+<li><p><em>Comprobación de consistencia:</em> Demuestre si la prima puesta a nivel obtenida coincide de forma exacta con la identidad actuarial basada en la exposición expuesta multiplicada por la tarifa actual de cierre.</p></li>
+</ol>
+<p><em>Criterio de éxito para la solución:</em></p>
+<ul>
+<li><p>Cálculo de la tarifa de cierre actual exacto: <span class="math inline">\(1,000 \times 1.03 \times 1.05 \times 1.04 = \mathbf{1,124.76\text{ USD}}\)</span>.</p></li>
+<li><p>Cálculo de la tarifa promedio anual ganada de 2025 exacto: <span class="math inline">\((1,081.50 + 1,124.76) / 2 = \mathbf{1,103.13\text{ USD}}\)</span>.</p></li>
+<li><p>Cálculo del factor on-level exacto: <span class="math inline">\(OLF_{2025} = 1,124.76 / 1,103.13 = \mathbf{1.01960784}\)</span> (canónico: 1.01961).</p></li>
+<li><p>Prima on-level calculada: <span class="math inline">\(13.789125\text{M} \times 1.01960784 = \mathbf{14.059500\text{ millones de USD}}\)</span>.</p></li>
+<li><p>Comprobación de la identidad: <span class="math inline">\(12,500 \text{ exposures} \times 1,124.76\text{ USD} = \mathbf{14,059,500\text{ USD}}\)</span> (coincidencia perfecta).</p></li>
+</ul>
+</div>
+<div id="ejercicio-3---clasificación-de-gastos-y-cálculo-de-la-fracción-admisible" class="section level4 hasAnchor">
+<h4>Ejercicio 3 - Clasificación de gastos y cálculo de la Fracción Admisible<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicio-3---clasificaci%C3%B3n-de-gastos-y-c%C3%A1lculo-de-la-fracci%C3%B3n-admisible" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>El departamento de Pricing de Meridiano Seguros asume la siguiente estructura de gastos operativos y margen técnico para la tarificación comercial de daños: un gasto fijo administrativo de exactamente <strong>60 USD por exposición</strong> expuesta, una tasa de comisiones y corretaje variables del <strong>18% sobre la prima técnica</strong>, y una provisión para ganancia y contingencias fijada en el <strong>5% sobre la prima técnica</strong>. El costo de pérdidas esperado proyectado para el Accident Year 2027 se estima en <strong>894.02 USD por exposición</strong>.</p>
+<ol style="list-style-type: decimal">
+<li><p>Clasifique cada uno de los componentes de costos y gastos anteriores según su comportamiento dimensional y algebraico dentro del diseño tarifario.</p></li>
+<li><p>Calcule la fracción admisible para pérdidas y gastos fijos bajo esta estructura tarifaria.</p></li>
+<li><p>Calcule la tarifa errónea resultante de sumar de manera simple el costo proyectado de pérdidas y los gastos fijos por exposición y aplicar un recargo porcentual directo del 23% para cubrir comisiones y ganancia.</p></li>
+<li><p>Demuestre de manera contable cuál sería la cantidad neta residual real que quedaría libre y disponible para pagar reclamaciones si Meridiano cobrara esa tarifa errónea, calculando de manera exacta el déficit financiero resultante por unidad de exposición.</p></li>
+</ol>
+<p><em>Criterio de éxito para la solución:</em></p>
+<ul>
+<li><p>Clasificación: El costo de pérdidas (894.02 USD) y los gastos fijos (60 USD) se comportan como cantidades aditivas por exposición en el numerador. Las comisiones variables (18%) y la ganancia (5%) se comportan como deducciones porcentuales de la prima de venta en el denominador.</p></li>
+<li><p>Fracción admisible calculada: <span class="math inline">\(1 - 0.18 - 0.05 = \mathbf{0.77 \quad (77\% \text{ del precio final})}\)</span>.</p></li>
+<li><p>Cálculo de la tarifa errónea: <span class="math inline">\((894.02 + 60) \times 1.23 = \mathbf{1,173.45\text{ USD}}\)</span>.</p></li>
+<li><p>Costo combinado de pérdidas y gastos fijos reales: <span class="math inline">\(894.02 + 60 = \mathbf{954.02\text{ USD}}\)</span>.</p></li>
+<li><p>Cantidad neta residual real disponible bajo la tarifa errónea: <span class="math inline">\(1,173.45 \times 0.77 = \mathbf{903.56\text{ USD}}\)</span>.</p></li>
+<li><p>Déficit financiero resultante por exposición exacto: <span class="math inline">\(903.56 - 954.02 = \mathbf{-50.46\text{ USD por exposición}}\)</span>.</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div id="ratemaking-loss-cost-and-loss-ratio-methods" class="section level2 hasAnchor">
+<h2>5.3 - Ratemaking: Loss Cost and Loss Ratio Methods<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ratemaking-loss-cost-and-loss-ratio-methods" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<blockquote>
+<p><em>Dos caminos algebraicos hacia el mismo equilibrio financiero</em></p>
+</blockquote>
+<div id="el-método-de-costo-de-siniestralidad-calcula-el-financiamiento-directo-por-exposición" class="section level3 hasAnchor">
+<h3>5.3.1 El método de Costo de Siniestralidad calcula el financiamiento directo por exposición<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-m%C3%A9todo-de-costo-de-siniestralidad-calcula-el-financiamiento-directo-por-exposici%C3%B3n" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>En la culminación de la preparación de datos históricos del portafolio comercial de <strong>Meridiano Seguros</strong>, la actuaria de Pricing, <strong>Lucía</strong>, dispone de todos los ingredientes económicos necesarios para diseñar la tarifa del <strong>Accident Year 2027</strong>. Tras aplicar de manera rigurosa los ajustes de desarrollo, tendencia y puesta a nivel en la sección anterior, los parámetros técnicos de la cartera se encuentran perfectamente homogeneizados:</p>
+<ul>
+<li><p><strong>Costo de Siniestralidad Proyectado (<em>Projected Loss Cost</em>, <span class="math inline">\(LC\)</span>):</strong> <strong>894.02 USD por exposición</strong> (derivado de aplicar una tendencia combinada de frecuencia y severidad del 7.06% anual compuesto durante un periodo de tendencia de exactamente 2.0 años sobre el costo de pérdida base de 780 USD).</p></li>
+<li><p><strong>Gastos Fijos por Exposición (<em>Fixed Expenses</em>, <span class="math inline">\(FE\)</span>):</strong> <strong>60.00 USD por exposición</strong>.</p></li>
+<li><p><strong>Gastos Variables de Suscripción (<em>Variable Expenses</em>, <span class="math inline">\(v\)</span>):</strong> <strong>18% de la prima técnica final</strong> (<span class="math inline">\(v = 0.18\)</span>).</p></li>
+<li><p><strong>Provisión de Ganancia y Contingencias (<em>Profit and Contingencies</em>, <span class="math inline">\(q\)</span>):</strong> <strong>5% de la prima técnica final</strong> (<span class="math inline">\(q = 0.05\)</span>).</p></li>
+</ul>
+<p>El primero de estos números, el costo de siniestralidad proyectado de <strong>894.02 USD por exposición</strong>, es el último valor que Lucía heredó de la Sección 5.2, y lo identifica con precisión como el <em>prospective expected loss cost per exposure</em>. Al contemplarlo surge de inmediato la pregunta intuitiva: <em>si Meridiano Seguros cobrara exactamente 894.02 USD por exposición, ¿estaría la nueva tarifa correctamente indicada?</em> La respuesta instintiva es afirmativa, pues ese importe cubriría con precisión las pérdidas esperadas. Pero <strong>Irene</strong>, la actuaria jefa, formula de inmediato la objeción decisiva: <strong>«¿Y quién paga los gastos?»</strong>. Los gastos fijos de 60 USD por exposición, el 18% de gastos variables y el 5% de provisión de ganancia también deben financiarse con esa misma tarifa. Una tarifa técnica debe financiar mucho más que las pérdidas; por eso el costo de siniestralidad, por sí solo, no es una indicación de prima.</p>
+<p>Al situarse en la fecha de valoración del <strong>31 de diciembre de 2025</strong>, Lucía se enfrenta a la pregunta central de esta sección: <strong>¿Cómo transformamos esta estructura de costos esperados y márgenes porcentuales en una tarifa técnica absoluta por exposición y qué porcentaje de cambio requiere Meridiano Seguros frente a su tarifa actual?</strong>.</p>
+<p>La tarifa comercial de cierre vigente al 31 de diciembre de 2025 (<span class="math inline">\(R_{\text{current}}\)</span>) se sitúa en <strong>1,124.76 USD por exposición</strong>. Para determinar la tarifa técnica indicada (<span class="math inline">\(R_{\text{ind}}\)</span>), Lucía recurre en primer lugar al <strong>Método de Costo de Siniestralidad</strong> (<em>Loss Cost Method</em>). Este enfoque adopta una perspectiva absoluta y aditiva por unidad de exposición: construye la tarifa sumando los costos directos esperados en el numerador y reduciendo el denominador por la fracción de prima que consumirán los gastos porcentuales variables y la ganancia.</p>
+<p>Formalmente, el equilibrio financiero de flujos de caja exige que cada tarifa cobrada (<span class="math inline">\(R\)</span>) sea exactamente suficiente para financiar las pérdidas esperadas, los gastos fijos por exposición, los gastos variables (proporcionales a la propia tarifa) y el margen de ganancia técnica:</p>
+<p><span class="math display">\[R = LC + FE + vR + qR\]</span></p>
+<p>Para aislar la variable de tarifa requerida (<span class="math inline">\(R\)</span>), Lucía desplaza todos los términos dependientes del precio final al miembro izquierdo de la ecuación de balance:</p>
+<p><span class="math display">\[R - vR - qR = LC + FE\]</span></p>
+<p><span class="math display">\[R(1 - v - q) = LC + FE\]</span></p>
+<p>La diferencia residual <span class="math inline">\((1 - v - q)\)</span> representa la <strong>fracción admisible para pérdidas y gastos fijos</strong> (<em>permissible fraction</em>), la cual se establece bajo la estructura de Meridiano Seguros en un <strong>77%</strong> de cada dólar de prima recaudado (<span class="math inline">\(1 - 0.18 - 0.05 = 0.77\)</span>). Al despejar la tarifa indicada, se obtiene la formulación clásica del método <em>Loss Cost</em>:</p>
+<p><span class="math display">\[R_{\text{ind}} = \frac{LC + FE}{1 - v - q}\]</span></p>
+<p>Al sustituir los parámetros canónicos auditados y congelados del portafolio en la ecuación, Lucía calcula de forma exacta la tarifa requerida:</p>
+<p><span class="math display">\[R_{\text{ind}} = \frac{894.0238008\text{ USD} + 60.00\text{ USD}}{0.77} = \frac{954.0238008\text{ USD}}{0.77} = \mathbf{1,238.991949\text{ USD}}\]</span></p>
+<p>Este resultado se redondea de forma operacional a <strong>1,238.99 USD por exposición</strong>. Conviene enunciarlo con la precisión debida: bajo los supuestos canónicos de siniestralidad prospectiva, gastos y ganancia, la <strong>tarifa media indicada</strong> (<em>mathematical average indicated rate</em>) es de 1,238.99 USD por exposición. No se trata de un precio que Meridiano Seguros deba cobrar exactamente: la tarifa finalmente implementada puede diferir de la indicación por juicio actuarial, decisiones regulatorias, segmentación, consideraciones competitivas o restricciones de implementación. La indicación es el resultado del balance económico, no el precio final de venta; es decir, <em>indication ≠ final implemented rate</em>.</p>
+<p>Para de manera analítica deducir la variación de precios requerida, se calcula el <strong>factor de cambio de tarifa</strong> (<span class="math inline">\(I\)</span>) dividiendo la tarifa indicada entre la tarifa vigente actual (<span class="math inline">\(R_{\text{current}} = 1,124.76\)</span> USD):</p>
+<p><span class="math display">\[I = \frac{R_{\text{ind}}}{R_{\text{current}}} = \frac{1,238.991949\text{ USD}}{1,124.76\text{ USD}} = \mathbf{1.10156118}\]</span></p>
+<p>Restando la unidad, obtenemos el <strong>cambio porcentual de tarifa indicado</strong> (<span class="math inline">\(\Delta r = I - 1\)</span>):</p>
+<p><span class="math display">\[\Delta r = 1.10156118 - 1 = \mathbf{+10.1561177\% \approx +10.16\%}\]</span></p>
+<p>Este resultado indica que, bajo las hipótesis de siniestralidad prospectiva y gastos seleccionados, la tarifa media indicada se sitúa aproximadamente un <strong>10.16% por encima del nivel de tarifa media vigente</strong> de Meridiano Seguros para el Accident Year 2027. Se trata de una indicación tarifaria media agregada, y conviene precisar qué <strong>no</strong> significa: no significa que las pérdidas hayan aumentado un 10.16%, ni que la inflación sea del 10.16%, ni que la tarifa deba implementarse de inmediato en esa cuantía, ni que cada póliza individual deba recibir un cambio del 10.16%.</p>
+</div>
+<div id="el-método-de-razón-de-siniestralidad-traduce-la-necesidad-en-ratios-de-prima-actual" class="section level3 hasAnchor">
+<h3>5.3.2 El método de Razón de Siniestralidad traduce la necesidad en ratios de prima actual<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-m%C3%A9todo-de-raz%C3%B3n-de-siniestralidad-traduce-la-necesidad-en-ratios-de-prima-actual" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Aunque el método <em>Loss Cost</em> resulta de enorme claridad intuitiva al trabajar con dólares absolutos por póliza, las compañías de seguros organizan frecuentemente sus revisiones de tarifas utilizando la perspectiva del <strong>Método de Razón de Siniestralidad</strong> (<em>Loss Ratio Method</em>). Este enfoque no busca fijar directamente el precio en dólares; en su lugar, evalúa qué porción de la estructura de tarifas actual está siendo consumida por los siniestros proyectados y los gastos fijos, para determinar la suficiencia o insuficiencia porcentual del nivel de precios vigente.</p>
+<p>Para aplicar este método, Lucía traduce en primer lugar los costos aditivos del numerador en ratios relativos a la tarifa actual (<span class="math inline">\(R_{\text{current}} = 1,124.76\)</span> USD):</p>
+<ol style="list-style-type: decimal">
+<li><p><strong>Razón de Siniestralidad Proyectada (<em>Projected Loss Ratio</em>, <span class="math inline">\(LR_{\text{proj}}\)</span>):</strong> Mide el costo esperado de pérdida futura como fracción de la prima técnica que cobramos hoy.</p>
+<p><span class="math display">\[LR_{\text{proj}} = \frac{LC}{R_{\text{current}}} = \frac{894.0238008\text{ USD}}{1,124.76\text{ USD}} = \mathbf{79.48573925\% \approx 79.49\%}\]</span></p></li>
+<li><p><strong>Razón de Gastos Fijos (<em>Fixed Expense Ratio</em>, <span class="math inline">\(FER\)</span>):</strong> Expresa el costo administrativo por exposición como fracción de la prima que cobramos hoy.</p>
+<p><span class="math display">\[FER = \frac{FE}{R_{\text{current}}} = \frac{60.00\text{ USD}}{1,124.76\text{ USD}} = \mathbf{5.33447135\% \approx 5.33\%}\]</span></p></li>
+</ol>
+<p>Al sumar ambos ratios, Lucía obtiene el <strong>ratio de costos totales requeridos a tarifa actual</strong> (<span class="math inline">\(79.485739\% + 5.334471\% = \mathbf{84.820211\%}\)</span>). Este porcentaje indica que, si mantuviéramos la tarifa actual de 1,124.76 USD sin modificaciones durante el periodo prospectivo, el 84.82% de cada dólar recaudado se consumiría exclusivamente en pagar siniestros proyectados y gastos fijos.</p>
+<p>Dado que la estructura interna exige reservar el 23% para gastos variables (18%) y provisión de ganancia (5%), la fracción de prima disponible libre de márgenes es del 77%. El factor de indicación tarifaria (<span class="math inline">\(I\)</span>) se calcula de forma directa dividiendo la necesidad de costo agregada entre la fracción admisible permitida:</p>
+<p><span class="math display">\[I = \frac{LR_{\text{proj}} + FER}{1 - v - q} = \frac{0.79485739 + 0.05334471}{0.77} = \frac{0.84820211}{0.77} = \mathbf{1.10156118}\]</span></p>
+<p>Restando la unidad, obtenemos el cambio porcentual indicado:</p>
+<p><span class="math display">\[\Delta r = 1.10156118 - 1 = \mathbf{+10.1561177\% \approx +10.16\%}\]</span></p>
+<p>Para derivar la tarifa técnica requerida implícita, Lucía simplemente multiplica la tarifa comercial vigente por el factor de indicación obtenido:</p>
+<p><span class="math display">\[R_{\text{ind}} = R_{\text{current}} \times I = 1,124.76\text{ USD} \times 1.10156118 = \mathbf{1,238.991949\text{ USD}}\]</span></p>
+<p>El resultado coincide de forma milimétrica con el obtenido mediante el método <em>Loss Cost</em>, demostrando la profunda estabilidad matemática que gobierna el diseño de tarifas.</p>
+</div>
+<div id="dos-métodos-un-solo-balance-la-reconciliación-algebraica-perfecta" class="section level3 hasAnchor">
+<h3>5.3.3 Dos métodos, un solo balance: la reconciliación algebraica perfecta<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#dos-m%C3%A9todos-un-solo-balance-la-reconciliaci%C3%B3n-algebraica-perfecta" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>La perfecta coincidencia de los resultados anteriores no es una casualidad numérica ni el efecto de un redondeo afortunado de decimales; constituye una <strong>identidad algebraica fundamental</strong> de la ciencia actuarial. Para desvelar este comportamiento de manera transparente, la actuaria jefa, <strong>Irene</strong>, exige realizar una demostración formal de la equivalencia entre ambos métodos.</p>
+<p>Partimos de la definición del factor de cambio de tarifa (<span class="math inline">\(I\)</span>) derivado bajo el método de Costo de Siniestralidad:</p>
+<p><span class="math display">\[I = \frac{R_{\text{ind}}}{R_{\text{current}}}\]</span></p>
+<p>Sustituyendo la definición analítica de la tarifa indicada (<span class="math inline">\(R_{\text{ind}}\)</span>) en el numerador:</p>
+<p><span class="math display">\[I = \frac{\frac{LC + FE}{1 - v - q}}{R_{\text{current}}}\]</span></p>
+<p>Dado que la división entre la tarifa vigente actual (<span class="math inline">\(R_{\text{current}}\)</span>) afecta a todo el numerador, podemos distribuir el término de manera lineal dentro de la suma del cociente:</p>
+<p><span class="math display">\[I = \frac{\frac{LC}{R_{\text{current}}} + \frac{FE}{R_{\text{current}}}}{1 - v - q}\]</span></p>
+<p>Al sustituir las definiciones básicas del ratio de siniestralidad proyectada (<span class="math inline">\(LR_{\text{proj}} = LC / R_{\text{current}}\)</span>) y del ratio de gastos fijos (<span class="math inline">\(FER = FE / R_{\text{current}}\)</span>):</p>
+<p><span class="math display">\[I = \frac{LR_{\text{proj}} + FER}{1 - v - q}\]</span></p>
+<p>Esta última expresión es, precisamente, la fórmula del método de Razón de Siniestralidad. Queda demostrado de manera irrefutable que <strong>ambas formulaciones son idénticas y representan exactamente la misma ecuación de balance financiero expresada en dos sistemas de coordenadas cuantitativas distintos</strong>. El método <em>Loss Cost</em> trabaja con dólares absolutos por exposición, mientras que el método <em>Loss Ratio</em> opera con proporciones relativas respecto del nivel tarifario actual.</p>
+<p>Esta equivalencia impone una estricta disciplina de auditoría interna actuarial: <strong>si en la práctica de una aseguradora el método de Costo de Siniestralidad y el método de Razón de Siniestralidad produjeran indicaciones divergentes, esto constituiría una señal de error o desajuste de bases en los datos de entrada</strong>. Las discrepancias suelen surgir cuando se comete la imprecisión de mezclar pérdidas nominales históricas con primas on-level, o cuando se asumen periodos de tendencia temporales asimétricos entre el numerador y el denominador.</p>
+</div>
+<div id="la-asimetría-de-las-indicaciones-se-revela-ante-shocks-en-el-entorno-de-suscripción" class="section level3 hasAnchor">
+<h3>5.3.4 La asimetría de las indicaciones se revela ante shocks en el entorno de suscripción<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-asimetr%C3%ADa-de-las-indicaciones-se-revela-ante-shocks-en-el-entorno-de-suscripci%C3%B3n" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Para consolidar la comprensión estructural de las tarifas, Irene y Lucía someten el modelo de tarificación de Meridiano Seguros a cuatro experimentos dinámicos de sensibilidad, modificando un supuesto técnico a la vez y manteniendo todos los demás elementos estrictamente constantes en sus valores base:</p>
+<div id="experimento-1-shock-en-la-inflación-de-siniestros-ruptura-de-tendencia" class="section level4 hasAnchor">
+<h4>Experimento 1: Shock en la Inflación de Siniestros (Ruptura de Tendencia)<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#experimento-1-shock-en-la-inflaci%C3%B3n-de-siniestros-ruptura-de-tendencia" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Supongamos que, debido a presiones macroeconómicas en el costo de reparaciones, la tendencia anual de severidad de Meridiano aumenta del 6.0% al <strong>7.0% anual</strong>, manteniendo la tendencia de frecuencia en el 1.0%.</p>
+<ul>
+<li><p>La tasa combinada anual de costo de pérdida se eleva de 7.06% a:</p>
+<p><span class="math display">\[1.07 \times 1.01 = 1.0807 \implies \mathbf{8.07\% \text{ anual}}\]</span></p></li>
+<li><p>El costo de pérdida proyectado para el Accident Year 2027 a los 2 años de tendencia sube a:</p>
+<p><span class="math display">\[780\text{ USD} \times (1.0807)^2 = \mathbf{910.971742\text{ USD}}\]</span></p></li>
+<li><p>La nueva tarifa técnica indicada asciende a:</p>
+<p><span class="math display">\[R_{\text{ind}} = \frac{910.971742 + 60.00}{0.77} = \mathbf{1,261.002263\text{ USD}}\]</span></p></li>
+<li><p>El cambio porcentual requerido pasa de +10.16% a:</p>
+<p><span class="math display">\[\Delta r = \frac{1,261.002263}{1,124.76} - 1 = \mathbf{+12.113007\% \approx +12.11\%}\]</span></p></li>
+</ul>
+<p><em>Lección:</em> Un incremento de solo 100 puntos básicos en la inflación anual de severidad se transmite de forma multiplicativa y compuesta durante el periodo de tendencia de 2 años, amplificando la necesidad de tarifa final en casi 200 puntos básicos adicionales.</p>
+</div>
+<div id="experimento-2-shock-en-comisiones-de-suscripción-gastos-variables" class="section level4 hasAnchor">
+<h4>Experimento 2: Shock en Comisiones de Suscripción (Gastos Variables)<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#experimento-2-shock-en-comisiones-de-suscripci%C3%B3n-gastos-variables" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Supongamos ahora que, debido a una reestructuración de la red de intermediarios, los gastos variables de Meridiano Seguros se incrementan del 18% al <strong>20% de la prima técnica final</strong>.</p>
+<ul>
+<li><p>La fracción admisible para pérdidas y gastos fijos se contrae del 77% al:</p>
+<p><span class="math display">\[1 - 0.20 - 0.05 = \mathbf{0.75 \quad (75\%)}\]</span></p></li>
+<li><p>La nueva tarifa técnica indicada asciende a:</p>
+<p><span class="math display">\[R_{\text{ind}} = \frac{894.023801 + 60.00}{0.75} = \mathbf{1,272.031734\text{ USD}}\]</span></p></li>
+<li><p>El cambio porcentual requerido se eleva de forma drástica de +10.16% a:</p>
+<p><span class="math display">\[\Delta r = \frac{1,272.031734}{1,124.76} - 1 = \mathbf{+13.093615\% \approx +13.09\%}\]</span></p></li>
+</ul>
+<p><em>Lección:</em> El incremento del 2% en gastos variables exige elevar la tarifa técnica en casi un 3% debido a que el recargo se financia sobre el denominador del precio de venta final de la póliza.</p>
+</div>
+<div id="experimento-3-shock-en-gastos-fijos-de-operación" class="section level4 hasAnchor">
+<h4>Experimento 3: Shock en Gastos Fijos de Operación<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#experimento-3-shock-en-gastos-fijos-de-operaci%C3%B3n" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Supongamos que los gastos fijos administrativos por exposición sufren un incremento lineal debido a sistemas tecnológicos de la compañía, elevándose de 60.00 a <strong>70.00 USD por exposición</strong>.</p>
+<ul>
+<li><p>La nueva tarifa indicada asciende a:</p>
+<p><span class="math display">\[R_{\text{ind}} = \frac{894.023801 + 70.00}{0.77} = \mathbf{1,251.978962\text{ USD}}\]</span></p></li>
+<li><p>El cambio porcentual indicado se desplaza de manera lineal de +10.16% a:</p>
+<p><span class="math display">\[\Delta r = \frac{1,251.978962}{1,124.76} - 1 = \mathbf{+11.310765\% \approx +11.31\%}\]</span></p></li>
+</ul>
+<p><em>Lección:</em> El aumento aditivo de 10 USD de gastos fijos en el numerador se traduce en un incremento en la tarifa indicada de exactamente 12.99 USD por exposición (<span class="math inline">\(10 / 0.77\)</span>) debido a que cada dólar de costo aditivo incorporado debe sostener su porción correspondiente de comisiones y margen de ganancia.</p>
+</div>
+<div id="experimento-4-ajuste-de-la-tarifa-comercial-de-cierre-cambio-en-denominador" class="section level4 hasAnchor">
+<h4>Experimento 4: Ajuste de la Tarifa Comercial de Cierre (Cambio en Denominador)<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#experimento-4-ajuste-de-la-tarifa-comercial-de-cierre-cambio-en-denominador" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Supongamos que Meridiano Seguros hubiera implementado un incremento comercial preventivo antes del cierre de 2025, de manera que su tarifa vigente actual de cierre no fuera 1,124.76 USD, sino de <strong>1,200.00 USD por exposición</strong>. Asumimos que los supuestos de costos futuros y márgenes permanecen estrictamente sin cambios.</p>
+<ul>
+<li><p>La tarifa técnica indicada calculada bajo el método <em>Loss Cost</em> se mantiene estrictamente fija e inalterada en <strong>1,238.99 USD por exposición</strong>.</p></li>
+<li><p>El factor de indicación tarifaria requerido se contrae a:</p>
+<p><span class="math display">\[I = \frac{1,238.991949}{1,200.00} = \mathbf{1.03249329}\]</span></p></li>
+<li><p>El cambio de tarifa indicado cae de forma sustancial de +10.16% a:</p>
+<p><span class="math display">\[\Delta r = 1.03249329 - 1 = \mathbf{+3.249329\% \approx +3.25\%}\]</span></p></li>
+</ul>
+<p><em>Lección:</em> Este experimento desvela una asimetría conceptual fundamental entre ambos métodos: <strong>la tarifa indicada absoluta (<span class="math inline">\(R_{\text{ind}}\)</span>) es una propiedad exclusiva de la estructura de costos prospectivos y es enteramente insensible a la tarifa vigente actual</strong>. Sin embargo, el cambio porcentual requerido (<span class="math inline">\(\Delta r\)</span>) depende de manera crítica de la tarifa actual y disminuye de forma lineal conforme la compañía se sitúe más cerca del equilibrio técnico óptimo.</p>
+</div>
+</div>
+<div id="la-estructura-técnica-de-la-tarifa-requiere-transparencia-en-la-composición-de-cada-dólar" class="section level3 hasAnchor">
+<h3>5.3.5 La estructura técnica de la tarifa requiere transparencia en la composición de cada dólar<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#la-estructura-t%C3%A9cnica-de-la-tarifa-requiere-transparencia-en-la-composici%C3%B3n-de-cada-d%C3%B3lar" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Para cerrar el análisis de la tarifa del Accident Year 2027, Lucía e Irene desglosan de forma analítica el destino económico de cada dólar que Meridiano Seguros cobrará bajo la tarifa técnica indicada de <strong>1,238.99 USD por exposición</strong>:</p>
+<ul>
+<li><p><strong>Pérdidas Esperadas Proyectadas (<span class="math inline">\(LC\)</span>):</strong> <strong>894.02 USD</strong> de cada póliza (lo que representa el <strong>72.16%</strong> de la tarifa técnica final) se destinarán de forma exclusiva a financiar los siniestros de la cartera.</p></li>
+<li><p><strong>Gastos Fijos por Exposición (<span class="math inline">\(FE\)</span>):</strong> <strong>60.00 USD</strong> de cada póliza (equivalente al <strong>4.84%</strong> de la tarifa técnica final) financiarán los costos administrativos fijos por exposición de la aseguradora.</p></li>
+<li><p><strong>Gastos Variables de Suscripción (<span class="math inline">\(vR_{\text{ind}}\)</span>):</strong> <strong>223.02 USD</strong> de cada póliza (<span class="math inline">\(0.18 \times 1,238.9919\)</span>) financiarán las comisiones de agentes e impuestos proporcionales.</p></li>
+<li><p><strong>Provisión de Ganancia técnica (<span class="math inline">\(qR_{\text{ind}}\)</span>):</strong> <strong>61.95 USD</strong> de cada póliza (<span class="math inline">\(0.05 \times 1,238.9919\)</span>) se acumularán en el fondo de ganancia de la aseguradora.</p></li>
+</ul>
+<p>La reconciliación de la tarifa técnica indicada es perfecta:</p>
+<p><span class="math display">\[894.023801\text{ USD} + 60.00\text{ USD} + 223.018551\text{ USD} + 61.949597\text{ USD} = \mathbf{1,238.991949\text{ USD}}\]</span></p>
+<p><span class="math display">\[72.157354\% + 4.842646\% + 18.00\% + 5.00\% = \mathbf{100.00\%}\]</span></p>
+<p>Al finalizar este cálculo, Lucía e Irene contemplan la composición técnica final de la tarifa. De manera rigurosa, se desvela que el <strong>ratio de pérdidas técnica esperado bajo la nueva tarifa indicada es de 72.16%</strong>, una cifra que se ubica por debajo de la razón proyectada original a tarifa actual de <strong>79.49%</strong>. Esta disminución porcentual no representa una mejora en el riesgo de la cartera ni una disminución en el costo absoluto de los siniestros (los cuales siguen fijos en 894.02 USD); es la consecuencia de haber expandido el denominador tarifario de la base actual de 1,124.76 USD a la tarifa de equilibrio técnico de 1,238.99 USD.</p>
+<p>Este contraste numérico final cierra el bloque asegurador de la serie con un recordatorio del rigor metodológico: <strong>una cifra técnica actuarial jamás es una verdad absoluta por sí sola; es el resultado de un balance de flujos que debe ser interpretado respetando la base matemática que lo hace posible</strong>.</p>
+<div id="el-dispositivo-de-enseñanza-retrospectiva-hindsight-1" class="section level4 hasAnchor">
+<h4>El Dispositivo de Enseñanza Retrospectiva (<em>Hindsight</em>)<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#el-dispositivo-de-ense%C3%B1anza-retrospectiva-hindsight-1" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Como recurso retrospectivo de enseñanza actuarial, conviene contrastar las decisiones tomadas en la fecha de valoración con la <strong>verdad sintética</strong> del Accident Year 2024 —<strong>9.360 millones de USD</strong>—, que Mateo, Lucía e Irene desconocían entonces. La comparación completa de los costos últimos estimados frente a esa verdad se desarrolló en la Section 5.1: Chain-Ladder y Bornhuetter-Ferguson se situaron muy cerca del costo final, mientras que el método de Razón de Siniestralidad Esperada, anclado a su priori del 75%, lo sobreestimó de forma sustancial al ignorar que la siniestralidad real de 2024 se desarrollaba por debajo del presupuesto técnico original.</p>
+<p>Esta brecha ilustra la lección de la Parte 5: <strong>cada método representa un peso de credibilidad explícito sobre la información, y la elección del actuario determina qué información decide creer</strong>.</p>
+</div>
+</div>
+<div id="cierre-y-puente-final-11" class="section level3 hasAnchor">
+<h3>Cierre y Puente Final<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#cierre-y-puente-final-11" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Al concluir esta sección y cerrar el análisis determinista de tarifas de seguros, Mateo, Lucía e Irene han completado con éxito todo el bloque de modelado y decisiones de seguros de corto plazo (Parts 1 a 5). Hemos transformado pérdidas individuales inmaduras del pasado en reservas técnicas sólidas, e históricos nominales incompletos en tarifas técnicas defendibles para el futuro de Meridiano Seguros. Todas estas decisiones se han construido estimando los costos promedio esperados y modelando la incertidumbre probabilística de la siniestralidad agregada.</p>
+<p>Sin embargo, el universo financiero introduce un nuevo y revolucionario paradigma de valoración para contratos cuyos flujos de caja también son contingentes, como las opciones financieras. <em>Si una institución financiera vende una opción cuyo pago futuro es incierto porque depende estrictamente del precio futuro de una acción, ¿debemos calcular su precio estimando primero las probabilidades físicas de que la acción suba o baje y aplicando recargos actuariales, o podemos construir hoy un portafolio de activos cotizados en el mercado que replique exactamente los flujos de la opción y restrinja su precio mediante no arbitraje?</em> <strong>Esta ruptura de paradigma y la introducción del concepto de replicación sin necesidad de estimar pérdidas físicas abre directamente la Part 6 - Option Pricing Fundamentals (Sección 6.1).</strong></p>
+</div>
+<div id="ejercicios-11" class="section level3 hasAnchor">
+<h3>Ejercicios<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicios-11" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div id="ejercicio-1---determinación-de-la-tarifa-técnica-mediante-el-loss-cost-method" class="section level4 hasAnchor">
+<h4>Ejercicio 1 - Determinación de la Tarifa Técnica mediante el Loss Cost Method<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicio-1---determinaci%C3%B3n-de-la-tarifa-t%C3%A9cnica-mediante-el-loss-cost-method" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>El departamento de Pricing de una compañía de seguros analiza el Accident Year 2027 para una cartera de seguros de transporte comercial. Tras la fase de preparación de datos, la compañía cuenta con las siguientes variables estimadas prospectivas: un costo de pérdidas esperado (<span class="math inline">\(LC\)</span>) de exactamente <strong>894.0238008 USD por exposición</strong>, un gasto administrativo fijo por exposición (<span class="math inline">\(FE\)</span>) de <strong>60.00 USD por exposición</strong>, un ratio de gastos variables de suscripción (<span class="math inline">\(v\)</span>) del <strong>18% sobre la prima técnica</strong> y una provisión técnica para ganancia y contingencias (<span class="math inline">\(q\)</span>) del <strong>5% sobre la prima técnica</strong>. La tarifa comercial de cierre vigente es de <strong>1,124.76 USD por exposición</strong>.</p>
+<ol style="list-style-type: decimal">
+<li><p>Derive la ecuación de equilibrio de flujos de caja y justifique algebraicamente por qué el recargo por gastos variables y provisión de ganancia funciona de manera proporcional en el denominador de la fórmula actuarial.</p></li>
+<li><p>Calcule de manera exacta la tarifa técnica indicada (<span class="math inline">\(R_{\text{ind}}\)</span>) por exposición aplicando el método <em>Loss Cost</em>.</p></li>
+<li><p>Calcule el factor de indicación tarifaria requerido (<span class="math inline">\(I\)</span>) y deduzca de manera porcentual la variación de precios indicada (<span class="math inline">\(\Delta r\)</span>) respecto de la tarifa actual.</p></li>
+<li><p>Desglose de manera analítica la composición de cada unidad de la tarifa técnica indicada calculando la porción en dólares destinada a siniestros, gastos fijos, gastos variables y margen de ganancia técnica. Verifique que la suma de los componentes reconcilia de forma exacta con la tarifa indicada obtenida.</p></li>
+<li><p>Explique cuál sería la consecuencia financiera de cometer el error de recargar de forma porcentual directa el 23% sobre la suma de pérdidas esperadas y gastos fijos (multiplicar la suma por 1.23) para Meridiano Seguros.</p></li>
+</ol>
+<p><em>Criterio de éxito para la solución:</em></p>
+<ul>
+<li><p>Tarifa técnica indicada exacta: <span class="math inline">\(R_{\text{ind}} = (894.0238008 + 60) / 0.77 = \mathbf{1,238.991949\text{ USD}}\)</span>.</p></li>
+<li><p>Factor de indicación de tarifa: <span class="math inline">\(I = 1,238.991949 / 1,124.76 = \mathbf{1.10156118}\)</span>.</p></li>
+<li><p>Cambio porcentual indicado exacto: <span class="math inline">\(\Delta r = 1.10156118 - 1 = \mathbf{+10.1561177\% \approx +10.16\%}\)</span>.</p></li>
+<li><p>Composición en dólares: Siniestros = <span class="math inline">\(\mathbf{894.02\text{ USD}}\)</span>; Gastos fijos = <span class="math inline">\(\mathbf{60.00\text{ USD}}\)</span>; Gastos variables = <span class="math inline">\(0.18 \times 1,238.9919 = \mathbf{223.02\text{ USD}}\)</span>; Ganancia técnica = <span class="math inline">\(0.05 \times 1,238.9919 = \mathbf{61.95\text{ USD}}\)</span>. Suma = <span class="math inline">\(894.023801 + 60.00 + 223.018551 + 61.949597 = \mathbf{1,238.991949\text{ USD}}\)</span>.</p></li>
+<li><p>La tarifa errónea sería de 1,173.45 USD. Tras comisiones (18%) y margen de ganancia (5%), el fondo disponible neto sería de 903.56 USD (<span class="math inline">\(1,173.45 \times 0.77\)</span>), produciendo un déficit de financiamiento de exactamente <span class="math inline">\(-50.46\)</span> USD por póliza respecto de la necesidad de costo real (954.02 USD).</p></li>
+</ul>
+</div>
+<div id="ejercicio-2---reconstrucción-de-tarifas-mediante-el-loss-ratio-method" class="section level4 hasAnchor">
+<h4>Ejercicio 2 - Reconstrucción de Tarifas mediante el Loss Ratio Method<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicio-2---reconstrucci%C3%B3n-de-tarifas-mediante-el-loss-ratio-method" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Para el mismo portafolio de transporte comercial analizado en el Ejercicio 1, suponga que la compañía decide auditar la indicación técnica utilizando de forma exclusiva la perspectiva relativa del método <em>Loss Ratio</em>.</p>
+<ol style="list-style-type: decimal">
+<li><p>Calcule de manera exacta la Razón de Siniestralidad Proyectada (<span class="math inline">\(LR_{\text{proj}}\)</span>) relativa al nivel de tarifa comercial de cierre actual (<span class="math inline">\(R_{\text{current}} = 1,124.76\)</span> USD).</p></li>
+<li><p>Calcule de manera exacta la Razón de Gastos Fijos (<span class="math inline">\(FER\)</span>) relativa al nivel de tarifa actual.</p></li>
+<li><p>Aplique la ecuación general del método <em>Loss Ratio</em> para calcular el factor de indicación de tarifa (<span class="math inline">\(I\)</span>) requerido.</p></li>
+<li><p>Deduzca el cambio porcentual indicado (<span class="math inline">\(\Delta r\)</span>) y compruebe que coincide con el obtenido en el Ejercicio 1.</p></li>
+<li><p>Derive la tarifa técnica indicada (<span class="math inline">\(R_{\text{ind}}\)</span>) implícita multiplicando el factor de indicación obtenido por la tarifa comercial actual.</p></li>
+<li><p>Proporcione la demostración algebraica formal que demuestra que el método de Razón de Siniestralidad es algebraicamente equivalente al de Costo de Siniestralidad, identificando qué factor del numerador se distribuye para crear los ratios de prima.</p></li>
+</ol>
+<p><em>Criterio de éxito para la solución:</em></p>
+<ul>
+<li><p>Razón de Siniestralidad Proyectada exacta: <span class="math inline">\(LR_{\text{proj}} = 894.0238008 / 1,124.76 = \mathbf{79.48573925\% \approx 79.49\%}\)</span>.</p></li>
+<li><p>Razón de Gastos Fijos exacta: <span class="math inline">\(FER = 60.00 / 1,124.76 = \mathbf{5.33447135\% \approx 5.33\%}\)</span>.</p></li>
+<li><p>Factor de indicación de tarifa: <span class="math inline">\(I = (0.79485739 + 0.05334471) / 0.77 = \mathbf{1.10156118}\)</span>.</p></li>
+<li><p>Cambio porcentual de tarifa exacto: <span class="math inline">\(\Delta r = \mathbf{+10.16\%}\)</span>.</p></li>
+<li><p>Tarifa técnica indicada implícita: <span class="math inline">\(R_{\text{ind}} = 1,124.76 \times 1.10156118 = \mathbf{1,238.991949\text{ USD}}\)</span>.</p></li>
+<li><p>La demostración matemática formal debe dividir ambos miembros de la ecuación de tarifa indicada por <span class="math inline">\(R_{\text{current}}\)</span> y distribuir de forma lineal el denominador para reconstruir de forma exacta los ratios de prima actuales.</p></li>
+</ul>
+</div>
+<div id="ejercicio-3---auditoría-de-una-discrepancia-entre-métodos" class="section level4 hasAnchor">
+<h4>Ejercicio 3 - Auditoría de una Discrepancia entre Métodos<a href="pricing-and-reserving-for-short-term-insurance-coverages.html#ejercicio-3---auditor%C3%ADa-de-una-discrepancia-entre-m%C3%A9todos" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Dos analistas revisan la misma cartera de transporte comercial de Meridiano Seguros para el Accident Year 2027, partiendo de los mismos datos base preparados en la Sección 5.2 (<span class="math inline">\(LC = 894.0238008\)</span> USD, <span class="math inline">\(FE = 60.00\)</span> USD, <span class="math inline">\(v = 18\%\)</span>, <span class="math inline">\(q = 5\%\)</span>, <span class="math inline">\(R_{\text{current}} = 1,124.76\)</span> USD). Sin embargo, entregan dos indicaciones de tarifa que no reconcilian entre sí:</p>
+<ul>
+<li><p><strong>Analista A</strong> aplica el <em>Loss Cost Method</em> y reporta una indicación de tarifa de <strong>+12%</strong>.</p></li>
+<li><p><strong>Analista B</strong> aplica el <em>Loss Ratio Method</em> y reporta una indicación de tarifa de <strong>+8%</strong>.</p></li>
+</ul>
+<p>Sus hojas de trabajo contienen los siguientes desajustes de base (<em>basis mismatches</em>):</p>
+<ul>
+<li><p>El <strong>Analista A</strong> calculó correctamente la tarifa técnica indicada (<span class="math inline">\(R_{\text{ind}} = 1,238.99\)</span> USD), pero midió el cambio porcentual dividiéndola entre la <strong>tarifa promedio ganada de 2025</strong> (<span class="math inline">\(1,103.13\)</span> USD) en lugar de la <strong>tarifa comercial de cierre vigente</strong> (<span class="math inline">\(R_{\text{current}} = 1,124.76\)</span> USD).</p></li>
+<li><p>El <strong>Analista B</strong> proyectó el costo de pérdida aplicando únicamente la tendencia de severidad del <strong>6%</strong> (<span class="math inline">\(780 \times (1.06)^2 = 876.408\)</span> USD), omitiendo el componente de frecuencia del 1% que completa la tendencia combinada canónica del 7.06% (<span class="math inline">\(780 \times (1.0706)^2 = 894.0238008\)</span> USD).</p></li>
+</ul>
+<ol style="list-style-type: decimal">
+<li><p>Identifique cada desajuste de base presente en las dos hojas de trabajo.</p></li>
+<li><p>Corrija ambos errores devolviendo cada método a las bases canónicas coherentes.</p></li>
+<li><p>Reconcilie las dos indicaciones y demuestre que, corregidas, ambas producen exactamente el mismo resultado.</p></li>
+<li><p>Explique por qué promediar +12% y +8% para “resolver” la discrepancia sería una decisión actuarialmente indefendible.</p></li>
+</ol>
+<p><em>Criterio de éxito para la solución:</em></p>
+<ul>
+<li><p><strong>Error del Analista A (denominador del rate change):</strong> utilizó <span class="math inline">\(1,103.13\)</span> (average earned rate) en lugar de <span class="math inline">\(1,124.76\)</span> (current rate). Su indicación errónea es <span class="math inline">\(I_A = 1,238.991949 / 1,103.13 = \mathbf{1.12316} \Rightarrow \mathbf{+12.32\% \approx +12\%}\)</span>. Corregido: <span class="math inline">\(I = 1,238.991949 / 1,124.76 = \mathbf{1.10156118} \Rightarrow \mathbf{+10.16\%}\)</span>.</p></li>
+<li><p><strong>Error del Analista B (basis del projected loss cost):</strong> trendeó con severidad-sólo al 6% (<span class="math inline">\(LC_B = 780 \times (1.06)^2 = 876.408\)</span> USD) en lugar del combined trend del 7.06% (<span class="math inline">\(LC = 894.0238008\)</span> USD). Su indicación errónea es <span class="math inline">\(LR_{\text{proj},B} = 876.408 / 1,124.76 = 0.77919556\)</span>; sumando <span class="math inline">\(FER = 0.05334471\)</span> obtiene <span class="math inline">\(0.83254027\)</span>, de modo que <span class="math inline">\(I_B = 0.83254027 / 0.77 = \mathbf{1.08122} \Rightarrow \mathbf{+8.12\% \approx +8\%}\)</span>. Corregido: <span class="math inline">\(LR_{\text{proj}} = 0.79485739\)</span>, suma <span class="math inline">\(= 0.84820211\)</span>, <span class="math inline">\(I = 0.84820211 / 0.77 = \mathbf{1.10156118} \Rightarrow \mathbf{+10.16\%}\)</span>.</p></li>
+<li><p><strong>Reconciliación:</strong> con bases coherentes, ambos métodos coinciden exactamente en <span class="math inline">\(I = 1.10156118\)</span> (<span class="math inline">\(\Delta r = +10.16\%\)</span>) y en <span class="math inline">\(R_{\text{ind}} = 1,238.99\)</span> USD.</p></li>
+<li><p><strong>Por qué promediar es indefendible:</strong> <span class="math inline">\(+12\%\)</span> y <span class="math inline">\(+8\%\)</span> no son dos estimaciones legítimas del mismo balance, sino el producto de dos errores de base distintos; su promedio (<span class="math inline">\(+10\%\)</span>) carece de significado económico y, además, ocultaría los errores en lugar de corregirlos. Bajo inputs idénticos y coherentes ambos métodos deben producir la misma indicación, de modo que una discrepancia entre ellos es una <strong>señal de control de calidad</strong> (<em>audit signal</em>) que obliga a auditar las bases del cálculo -nunca una invitación a promediar.</p></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="introduction-to-credibility.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="option-pricing-fundamentals.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": null,
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": null,
+  "history": null,
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>
